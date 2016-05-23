@@ -1,11 +1,11 @@
 #### To do's for short term:
 - [ ] **[Faruk]** Cycle view fix.
-- [ ] vox2pix selection (blue thing) polish.
+- [ ] **[Marian]** Custom sector_mask or matplotlib.patches.wedge?
+- [ ] **[Marian]** Prune conversion from sector mask to histogram (matplotlib paths?).
 - [ ] Assign transparent colors to non-masked regions in ima browser.
 
 #### To do's for later:
-- [ ] **[Marian]** Custom sector_mask or matplotlib.patches.wedge?
-- [ ] **[Marian]** Prune conversion from sector mask to histogram (matplotlib paths?).
+- [ ] vox2pix selection (blue thing) polish.
 - [ ] Selection array dynamic update (add, subtract) and later undo, redo, history.
 - [ ] A gallery of interesting segmentations.
 - [ ] Inkscape style hold and drag nodes for circle radius, theta min/max update.
