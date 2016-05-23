@@ -1,5 +1,5 @@
 #### To do's for short term:
-- [X] *[Marian]** Lasso fix in devel branch.
+- [X] **[Marian]** Lasso fix in devel branch.
 - [ ] **[Faruk]** Cycle view fix.
 - [ ] vox2pix selection (blue thing) polish.
 - [ ] Assign transparent colors to non-masked regions in ima browser.
