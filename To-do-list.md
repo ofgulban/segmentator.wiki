@@ -1,4 +1,5 @@
 ### To do's for short term:
+- [ ] **[Faruk]** Automatic input scaling.
 - [ ] **[Faruk]** Cycle view fix.
 - [ ] **[Marian]** Custom sector_mask or matplotlib.patches.wedge?
 - [ ] **[Marian]** Prune conversion from sector mask to histogram (matplotlib paths?).
