@@ -1,3 +1,5 @@
+Meeting notes from 20 May 2016
+
 ### To do's for short term:
 - [ ] **[Faruk]** Automatic input scaling.
 - [ ] **[Faruk]** Cycle view fix.
