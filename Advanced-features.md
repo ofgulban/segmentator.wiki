@@ -21,10 +21,24 @@ ___
 
 If you are scared of messing up your current python modules consider using [miniconda](http://conda.pydata.org/miniconda.html) with [virtual python environments](http://conda.pydata.org/docs/using/envs.html).
 
-**2. Create volume histogram counts '.npy' file.**
+**2. Create volume histogram counts 'volHist.npy' file.**
 
-You can either use 'Export Counts' button in the GUI. <img src="https://github.com/ofgulban/segmentator/wiki/pictures/segmentator_002.png"  width="100">
+You can either use hist2D_counts.py (for the usage, see ```python hist2D_counts --help```).
 
-or
+or use 'Export Counts' button in the GUI.
 
-run hist2D_counts.py (see ```python hist2D_counts --help``` for the usage).
+<img src="https://github.com/ofgulban/segmentator/wiki/pictures/segmentator_002.png"  width="50">
+
+**3. Run 'ncut_prepare.py' to create 'ncut.npy'.**
+
+for the usage, see ```python ncut_prepare --help```
+
+**4. Run segmentator with --ncut argument.**
+
+```python segmentator.py /path/to/mydata/file.nii.gz --ncut /path/to/mydata/file_volHist_ncut.nii.gz```
+
+**5. Click on the volume histogram to explore the segmented regions.
+
+<img src="https://github.com/ofgulban/segmentator/wiki/pictures/segmentator_002.png"  width="50">
+
+
