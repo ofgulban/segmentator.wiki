@@ -23,7 +23,7 @@ If you are scared of messing up your current python modules consider using [mini
 
 **2. Create volume histogram counts '.npy' file.**
 
-You can either use 'Export Counts' button in the GUI. <img src="https://github.com/ofgulban/segmentator/wiki/pictures/segmentator_002.png"  width="50">
+You can either use 'Export Counts' button in the GUI. <img src="https://github.com/ofgulban/segmentator/wiki/pictures/segmentator_002.png"  width="100">
 
 or
 
