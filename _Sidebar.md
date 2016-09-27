@@ -4,13 +4,8 @@
 
 **Getting started**
 
-* [[Basic functionality]]
+* [[Installation]]
 * [[Advanced features]]
 
-**How to use**
-
-* [[Getting started]]
-* [[Deriche filter]]
-* [[Normalized graph cuts]]
 
 
