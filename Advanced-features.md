@@ -38,11 +38,12 @@ for the usage, see ```python ncut_prepare --help```
 ```python segmentator.py /path/to/mydata/file.nii.gz --ncut /path/to/mydata/file_volHist_ncut.nii.gz```
 
 **5. Click on the volume histogram to explore the segmented regions.**
-
+Some tips:
 * Left click divides regions.
 * Right click re-labels the regions. You can use the radio buttons to select the label to be assigned.
 * Label 0 removes the region.
 * Export nifti when you are done.
+* Left click on the image browser highlights the bin of the voxel in the 2D histogram.
 
 <img src="https://github.com/ofgulban/segmentator/wiki/pictures/segmentator_ncut.gif"  width="500">
 
