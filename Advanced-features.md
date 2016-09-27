@@ -25,7 +25,5 @@ If you are scared of messing up your current python modules consider using [mini
 
 You can either use hist2D_counts.py (for the usage, see ```python hist2D_counts --help```).
 
-or
-
-use 'Export Counts' button in the GUI: <img src="https://github.com/ofgulban/segmentator/wiki/pictures/segmentator_002.png"  width="50">
+or use 'Export Counts' button in the GUI: <img src="https://github.com/ofgulban/segmentator/wiki/pictures/segmentator_002.png"  width="50">
 
