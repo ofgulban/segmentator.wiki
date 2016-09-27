@@ -29,11 +29,11 @@ or use 'Export Counts' button in the GUI.
 
 <img src="https://github.com/ofgulban/segmentator/wiki/pictures/segmentator_002.png"  width="50">
 
-**3. Run 'ncut_prepare.py' to create 'ncut.npy'.
+**3. Run 'ncut_prepare.py' to create 'ncut.npy'.**
 
 for the usage, see ```python ncut_prepare --help```
 
-**4. Run segmentator with --ncut argument.
+**4. Run segmentator with --ncut argument.**
 
 ```bash
 python segmentator.py /path/to/mydata/file.nii.gz --ncut /path/to/mydata/file_volHist_ncut.nii.gz
