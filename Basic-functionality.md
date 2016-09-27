@@ -16,3 +16,7 @@ Or clone it with git.
 **3. Open terminal/command line and change directory to Segmentator folder.**
 
 ```cd /path/to/segmentator/```
+
+**4. Call segmentator.py with path to your nifti file.**
+
+```python segmentator.py /path/to/mydata/file.nii.gz```
