@@ -23,4 +23,4 @@ Or clone it with git.
 
 You should see something like this soon after:
 
-<img src="https://github.com/ofgulban/segmentator/wiki/pictures/segmentator_001.png"  width="300">
+<img src="https://github.com/ofgulban/segmentator/wiki/pictures/segmentator_001.png"  width="400">
