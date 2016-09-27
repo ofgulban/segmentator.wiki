@@ -5,7 +5,7 @@
 **Getting started**
 
 * [[Installation]]
-* [[Advanced features]]
+* [[How to use]]
 
 **Advanced features**
 
