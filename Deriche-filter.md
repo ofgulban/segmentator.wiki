@@ -1,5 +1,5 @@
 ### Deriche filter gradient magnitude
-1. Make sure you have [cython](http://cython.org/) module.
+**1. Make sure you have [cython](http://cython.org/) module.**
 ```bash
 pip install cython
 ```
