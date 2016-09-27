@@ -10,7 +10,7 @@
 **How to use**
 
 * [[Getting started]]
-** [[Deriche filter]]
-** [[Normalized graph cuts]]
+* [[Deriche filter]]
+* [[Normalized graph cuts]]
 
 
