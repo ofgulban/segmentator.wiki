@@ -1,5 +1,5 @@
 **Intro**
-* [[Home]]*
+* [[Home]]
 
 **Installation**
 
