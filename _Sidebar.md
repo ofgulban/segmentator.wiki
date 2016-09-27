@@ -1,5 +1,6 @@
 **Intro**
 * [[Home]]
+* [[References]]
 
 **Installation**
 
@@ -11,4 +12,4 @@
 * [[Getting started]]
 * [[Advanced features]]
 
-**[[References]]**
+
