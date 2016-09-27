@@ -1,4 +1,4 @@
-Make sure to have [Python 2.7](https://www.python.org/download/releases/2.7/) and the following modules installed:
+**Make sure to have [Python 2.7](https://www.python.org/download/releases/2.7/) and the following modules installed**:
 - [NumPy](http://www.numpy.org/)
 - [matplotlib](http://matplotlib.org/)
 - [NiBabel](http://nipy.org/nibabel/)
@@ -9,6 +9,4 @@ You might use:
 or if you have [neurodebian](http://neuro.debian.net/):
 ```sudo apt-get install python-numpy python-matplotlib python-nibabel```
 
-***
-
-Download the latest release of Segmentator from [here](https://github.com/ofgulban/segmentator/releases)
+**Download the latest release of Segmentator from [here](https://github.com/ofgulban/segmentator/releases)**
