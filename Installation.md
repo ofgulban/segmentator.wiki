@@ -25,4 +25,6 @@ You should see something like this soon after:
 
 <img src="https://github.com/ofgulban/segmentator/wiki/pictures/segmentator_001.png"  width="400">
 
-Try **dragging the red circle** around and changing some sliders. You can even directly **draw with the lasso** tool on the left panel by turning it on.
+Try **dragging the red circle** around and changing some sliders.
+
+You can even directly **draw with the lasso** tool on the left panel by turning it on.
