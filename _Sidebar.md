@@ -5,11 +5,12 @@
 **Installation**
 
 * [[Basic functionality]]
-* [[Virtual environment]]
+* [[Advanced features]]
 
 **How to use**
 
 * [[Getting started]]
-* [[Advanced features]]
+** [[Deriche filter]]
+** [[Normalized graph cuts]]
 
 
