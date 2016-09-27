@@ -20,3 +20,10 @@ ___
 **1. Make sure you have [scikit-image](http://scikit-image.org/) built from [this fork](https://github.com/ofgulban/scikit-image)**
 
 If you are scared of messing up your current python modules consider using [miniconda](http://conda.pydata.org/miniconda.html) with [virtual python environments](http://conda.pydata.org/docs/using/envs.html).
+
+**2. Create volume histogram counts '.npy' file.**
+There are two ways to do this. You can either use 'Export Counts' button in the GUI.
+
+or
+
+run hist2D_counts.py (see ```python hist2D_counts --help``` for the usage).
