@@ -35,6 +35,10 @@ for the usage, see ```python ncut_prepare --help```
 
 **4. Run segmentator with --ncut argument.**
 
-```bash
-python segmentator.py /path/to/mydata/file.nii.gz --ncut /path/to/mydata/file_volHist_ncut.nii.gz
-```
+```python segmentator.py /path/to/mydata/file.nii.gz --ncut /path/to/mydata/file_volHist_ncut.nii.gz```
+
+**5. Click on the volume histogram to explore the segmented regions.
+
+<img src="https://github.com/ofgulban/segmentator/wiki/pictures/segmentator_002.png"  width="50">
+
+
