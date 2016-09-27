@@ -43,7 +43,8 @@ Some tips:
 * Right click re-labels the regions. You can use the radio buttons to select the label to be assigned.
 * Label 0 removes the region.
 * Export nifti when you are done.
-* Left click on the image browser highlights the bin of the voxel in the 2D histogram.
+* Clicking on the image browser highlights the bin of the clicked voxel.
+* Adjust transparency or use the button next to it to toggle labels.
 
 <img src="https://github.com/ofgulban/segmentator/wiki/pictures/segmentator_ncut.gif"  width="500">
 
