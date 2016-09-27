@@ -39,10 +39,10 @@ for the usage, see ```python ncut_prepare --help```
 
 **5. Click on the volume histogram to explore the segmented regions.**
 
-Left click divides regions.
-Right click re-labels the regions. You can use the radio buttons to select the label to be assigned.
-Label 0 removes the region.
-Export nifti when you are done.
+* Left click divides regions.
+* Right click re-labels the regions. You can use the radio buttons to select the label to be assigned.
+* Label 0 removes the region.
+* Export nifti when you are done.
 
 <img src="https://github.com/ofgulban/segmentator/wiki/pictures/segmentator_ncut.gif"  width="500">
 
