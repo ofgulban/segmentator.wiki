@@ -2,7 +2,7 @@
 * [[Home]]
 * [[References]]
 
-**Installation**
+**Getting started**
 
 * [[Basic functionality]]
 * [[Advanced features]]
