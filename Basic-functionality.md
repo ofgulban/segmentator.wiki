@@ -20,3 +20,7 @@ Or clone it with git.
 **4. Call segmentator.py with path to your [nifti](https://en.wikipedia.org/wiki/List_of_file_formats "Neuroimaging Informatics Technology Initiative (NIfTI)") file.**
 
 ```python segmentator.py /path/to/mydata/file.nii.gz```
+
+You should see something like this soon after:
+
+
