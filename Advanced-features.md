@@ -39,6 +39,6 @@ for the usage, see ```python ncut_prepare --help```
 
 **5. Click on the volume histogram to explore the segmented regions.
 
-<img src="https://github.com/ofgulban/segmentator/wiki/pictures/segmentator_ncut.gif"  width="400">
+<img src="https://github.com/ofgulban/segmentator/wiki/pictures/segmentator_ncut.gif"  width="500">
 
 
