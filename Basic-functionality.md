@@ -9,4 +9,10 @@ You might use:
 or if you have [neurodebian](http://neuro.debian.net/):
 ```sudo apt-get install python-numpy python-matplotlib python-nibabel```
 
-**2. Download the latest release of Segmentator from [here](https://github.com/ofgulban/segmentator/releases)**
+**2. Download the latest release of Segmentator from [here](https://github.com/ofgulban/segmentator/releases).**
+
+Or clone it with git.
+
+**3. Open terminal/command line and change directory to Segmentator folder.**
+
+```cd /path/to/segmentator/```
