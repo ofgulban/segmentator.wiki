@@ -7,5 +7,8 @@
 * [[Installation]]
 * [[Advanced features]]
 
+**Advanced features**
 
+* [[Deriche filter]]
+* [[Normalized graph cuts]]
 
