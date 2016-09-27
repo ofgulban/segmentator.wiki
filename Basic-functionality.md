@@ -1,4 +1,4 @@
-**1. Make sure to have [Python 2.7](https://www.python.org/download/releases/2.7/) and the following modules installed**:
+**1. Make sure you have [Python 2.7](https://www.python.org/download/releases/2.7/) and the following modules installed**:
 - [NumPy](http://www.numpy.org/)
 - [matplotlib](http://matplotlib.org/)
 - [NiBabel](http://nipy.org/nibabel/)
@@ -23,4 +23,4 @@ Or clone it with git.
 
 You should see something like this soon after:
 
-
+<img src="https://github.com/ofgulban/segmentator/wiki/pictures/segmentator_001.png"  width="400">
