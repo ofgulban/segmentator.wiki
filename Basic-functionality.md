@@ -22,5 +22,5 @@ Or clone it with git.
 ```python segmentator.py /path/to/mydata/file.nii.gz```
 
 You should see something like this soon after:
-![test](https://github.com/ofgulban/segmentator.wiki/pictures/segmentator_001.png)
+![test](https://github.com/ofgulban/segmentator/wiki/pictures/segmentator_001.png)
 
