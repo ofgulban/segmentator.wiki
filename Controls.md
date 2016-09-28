@@ -11,6 +11,7 @@
 * Size decrease: _Middle click_ **or** _Down arrow_
 * Rotate (cw): _Right arrow_ **or** _ctrl + right click_
 * Rotate (ccw): _Left arrow_ **or** _ctrl + middle click_
+* Alternative mask view: _1_
 
 #### Experimental ncut feature (optional)
 * Divide region: _Right click_
