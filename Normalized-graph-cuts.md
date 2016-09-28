@@ -28,4 +28,4 @@ Some tips:
 * Clicking on the image browser highlights the bin of the clicked voxel.
 * Adjust transparency or use the button next to it to toggle labels.
 
-<img src="https://github.com/ofgulban/segmentator/wiki/pictures/segmentator_ncut.gif"  width="500">
+<img src="https://github.com/ofgulban/segmentator/wiki/pictures/segmentator_ncut.gif"  width="600">
