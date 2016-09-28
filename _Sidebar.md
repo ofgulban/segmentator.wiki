@@ -5,6 +5,7 @@
 **Getting started**
 
 * [[Installation]]
+* [[Controls]]
 * [[How to use]]
 
 **Advanced features**
