@@ -29,3 +29,6 @@ Some tips:
 * Adjust transparency or use the button next to it to toggle labels.
 
 <img src="https://github.com/ofgulban/segmentator/wiki/pictures/segmentator_ncut.gif"  width="600">
+
+___
+Note: Empty bins can be problematic for ncut if the data type is not adjusted for it. For instace having uint8 data but using scaling of 500 will results in a 2D histograms with stripe patterns.
