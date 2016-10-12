@@ -6,6 +6,7 @@
 
 * [[Installation]]
 * [[Controls]]
+* [[Preprocessing]]
 * [[How to use]]
 
 **Advanced features**
