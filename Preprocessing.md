@@ -2,6 +2,6 @@ There are some processing steps which will help to get cleaner 2D histograms. Cl
 
 For instance skull stripping makes a noticeable difference:
 
-(TDODO:picture here, before)
+(TODO:picture here, before)
 
 (TODO: picture here, after)
