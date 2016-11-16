@@ -3,6 +3,11 @@
 ```bash
 pip install cython
 ```
+or if you are using conda
+```bash
+conda install cython
+```
+
 
 **2. Change directory to segmentator folder and run:**
 ```bash
