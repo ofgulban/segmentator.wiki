@@ -15,7 +15,7 @@ cd /path/to/segmentator/
 python setup.py build_ext --inplace
 ```
 
-**3. You can substitude Deriche gradient magnitude by using '--gramag' argument:**
+**3. You can use Deriche gradient magnitude by adding '--gramag' argument:**
 ```bash
 python segmentator.py /path/to/mydata/file.nii.gz --gramag /path/to/mydata/file_graMag.nii.gz
 ```
