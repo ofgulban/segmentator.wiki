@@ -12,5 +12,5 @@ python setup.py build_ext --inplace
 
 **3. You can use Deriche gradient magnitude by adding '--gramag' argument:**
 ```bash
-python segmentator.py /path/to/mydata/file.nii.gz --gramag /path/to/mydata/file_graMag.nii.gz
+python segmentator.py /path/to/file.nii.gz --gramag /path/to/file_graMag.nii.gz
 ```
