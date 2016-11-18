@@ -1,13 +1,8 @@
 ### Deriche filter gradient magnitude
-**1. Make sure you have [cython](http://cython.org/) module.**
+**1. Make sure you have [cython](http://cython.org/) (tested version 0.24.1).**
 ```bash
 pip install cython
 ```
-or if you are using conda
-```bash
-conda install cython
-```
-
 
 **2. Change directory to segmentator folder and run:**
 ```bash
