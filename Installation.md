@@ -1,4 +1,4 @@
-**1. Make sure you have [Python 2.7](https://www.python.org/download/releases/2.7/) and the following modules installed**:
+**1. Make sure you have [Python 2.7](https://www.python.org/download/releases/2.7/) and the following packages installed**:
 
 | Package                              | Tested version |
 |--------------------------------------|----------------|
