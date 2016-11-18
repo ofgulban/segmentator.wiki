@@ -1,7 +1,10 @@
 **1. Make sure you have [Python 2.7](https://www.python.org/download/releases/2.7/) and the following modules installed**:
-- [NumPy](http://www.numpy.org/)
-- [matplotlib](http://matplotlib.org/)
-- [NiBabel](http://nipy.org/nibabel/)
+
+| Package                              | Tested version |
+|--------------------------------------|----------------|
+| [NumPy](http://www.numpy.org/)       | 1.11.1         |
+| [matplotlib](http://matplotlib.org/) | 1.5.3          |
+| [NiBabel](http://nipy.org/nibabel/)  | 2.1.0          |
 
 You might use:
  ```pip install numpy matplotlib nibabel```
