@@ -7,7 +7,10 @@
 * [[Installation]]
 * [[Controls]]
 * [[Preprocessing]]
-* [[How to use]]
+
+**How to use**
+* [[Case I: Brainvoyager]]
+* [[Case II: Freesurfer]]
 
 **Advanced features**
 
