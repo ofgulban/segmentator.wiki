@@ -32,5 +32,6 @@ After this operation -*tighter brain extraction* if you wish-, GM will not be ov
 
 ---
 
-**Tip I:** Rather than doing the advanced segmentation again, the tight brain mask can also be used on the resulting segmentation (WM-GM).
+**Tip I:** Rather than doing the advanced segmentation again, the tight brain mask can also be used on the resulting segmentation (WM-GM).  
 **Tip II:** Gradient magnitude image can be computed using the [Deriche filter](https://github.com/ofgulban/segmentator/wiki/Deriche-filter) as an alternative in step 2.
+**Tip III:** V16 files can be converted to nifti to have higher precision than 8-bit unsigned integer precision of VMR files in Brainvoyager.
