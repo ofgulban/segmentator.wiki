@@ -14,7 +14,7 @@ Following the [advanced segmentation pipeline in Brainvoyager](http://support.br
 These areas should be fixed for the operations assuming correct GM segmentation such as [cortical thickness analysis](http://support.brainvoyager.com/volume-space/45-cortical-thickness-analysis/191-users-guide-overview-of-cortical-thickness-analysis.html) or [cortical depth sampling](http://www.brainvoyager.com/bvqx/doc/UsersGuide/HighResDataAnalysis/WholeMeshCorticalDepthSampling.html).
 
 ### Solution:
-*Manual editing* or *grow regions tools* can be used solve this problem however these methods can be *very laborious and fiddly* depending on the **size of the data* and the *regions of interest*.
+*Manual editing* or *grow regions tools* can be used solve this problem however these methods can be *very laborious and fiddly* depending on the *size of the data* and the *regions of interest*.
 
 This work can also be done by using Segmentator, much less laborious and fiddly:
 
