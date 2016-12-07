@@ -21,7 +21,7 @@ This work can also be done by using Segmentator, much less laborious and fiddly:
 1. Convert Brainvoyager's VMR file to nifti using the nifti plugin.  
 2. Load the data to Segmentator:  
 ```python ~/segmentator.py /path/to/file.nii --percmin 0 -percmax 100 --scale 225```
-3. Position the circular mask in a way to leave out the unwanted tissues (eg. vessels and pial surface)
+3. Position the circular mask in a way to leave out the unwanted tissues (eg. vessels and pial surface)  
 <img src="pictures/howto_case1_fig2.png">
 4. Export the mask.
 5. Mask the nifti file (*TODO: expand, can be done using fslmaths, nibabel + numpy or BV*).
