@@ -1,7 +1,7 @@
 Segmentator can be used to fix the overgrown outer gray matter (GM) border in [Brainvoyager](http://www.brainvoyager.com/).
 
 ### Data:
-Siemens 7T scanner, MPRAGE T1w and PD, 0.7mm isotropic
+Siemens 7T scanner, MPRAGE T<sub>1</sub>-weighted and PD images, 0.7mm isotropic
 - PD scans are used to correct for the [spatial intensity inhomogeneities](http://www.brainvoyager.com/bvqx/doc/UsersGuide/HighResDataAnalysis/UsingPDScansForInhomogeneityCorrection.html) in T1w data.
 - [Automatic intensity inhomogeneity correction tool](http://brainvoyager.com/bv/doc/UsersGuide/Segmentation/IntensityInhomogeneityCorrection.html) is also used as an additional correction step.
 
