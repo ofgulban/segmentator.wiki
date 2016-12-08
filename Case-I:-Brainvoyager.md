@@ -22,6 +22,7 @@ This work can also be done by using Segmentator, much less laboriously:
 2. Load the data to Segmentator:  
 ```python ~/segmentator.py /path/to/file.nii --percmin 0 -percmax 100 --scale 225```
 3. Position the circular mask in a way to leave out the unwanted tissues (e.g vessels and pial surface), like so:  
+Position the red circular mask in the 2D Histogram (left panel) in a way to leave out the unwanted tissues (e.g vessels and pial surface) in the image browser (right panel), like so:
 <img src="pictures/howto_case1_fig2.png">
 4. Export the mask.
 5. Mask the nifti file (*TODO: expand, can be done using fslmaths, nibabel + numpy or BV*).
