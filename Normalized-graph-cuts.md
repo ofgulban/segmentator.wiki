@@ -7,7 +7,7 @@ If you are worrying about messing up your current python modules consider using 
 
 You can either use hist2D_counts.py (for the usage, see ```python hist2D_counts --help```).
 
-or use 'Export Counts' button in the GUI.
+or use 'Export Hist' button in the GUI.
 
 <img src="pictures/segmentator_002.png"  width="50">
 
