@@ -6,7 +6,7 @@
 
 * [[Installation]]
 * [[Controls]]
-* [[Preprocessing]]
+* [[General Preprocessing]]
 
 **How to use**
 * [[Case I: Brainvoyager]]
