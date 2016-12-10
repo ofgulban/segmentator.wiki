@@ -6,7 +6,7 @@ For instance skull stripping makes a noticeable difference:
 
 (TODO: picture here, after bet)
 
-Another crucial step is to remove inhomogeneities in the data. For instance see the effect of strong inhomogeneity:
+Another crucial step is to remove the **intensity inhomogeneities** in the data. For instance see the effect of strong inhomogeneity:
 
 (TODO: picture here, before bias field removal)
 
