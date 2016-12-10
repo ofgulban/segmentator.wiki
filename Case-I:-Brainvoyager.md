@@ -26,7 +26,7 @@ Position the red circular mask in the 2D Histogram (left panel) in a way to leav
 <img src="pictures/howto_case1_fig2.png">
 4. Save the mask (red voxels in the image browser) using *Export Nifti* button.
 5. Mask the nifti file (*TODO: expand, can be done using fslmaths, nibabel + numpy or BV*).
-6. Convert the nifti to VMR using the same plugin in Brainvoyager.
+6. Convert the nifti to VMR using the same plugin in Brainvoyager. Make sure that the file that you cant to convert back is in unzipped ```.nii``` format, not ```.nii.gz```.
 
 After this operation -*tighter brain extraction* if you wish-, GM will not be overgrown in the advanced segmentation pipeline.  
 <img src="pictures/howto_case1_anim01.gif">
