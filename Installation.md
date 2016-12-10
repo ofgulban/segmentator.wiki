@@ -31,3 +31,8 @@ You should see something like this soon after:
 Try **dragging the red circle** around and changing some sliders.
 
 You can even directly **draw with the lasso** tool on the left panel by turning it on.
+___
+**Dependencies for advanced features (optional):**
+- [scikit-image](http://scikit-image.org/), for [[normalized graph cuts|Normalized graph cuts]]. However you should install it from [this fork](https://github.com/ofgulban/scikit-image) for the required functionality. If you are scared of messing up your current python modules consider using [miniconda](http://conda.pydata.org/miniconda.html) with [virtual python environments](http://conda.pydata.org/docs/using/envs.html).
+
+- [cython](http://cython.org/) (tested on 0.24.1), for [[Deriche filter|Deriche filter]] gradient magnitude calculation.
