@@ -4,6 +4,8 @@ Segmentator can be used to fix the overgrown outer gray matter (GM) border in [B
 Siemens 7T scanner, MPRAGE T<sub>1</sub>-weighted and PD images, 0.7mm isotropic
 - PD scans are used to correct for the [spatial intensity inhomogeneities](http://www.brainvoyager.com/bvqx/doc/UsersGuide/HighResDataAnalysis/UsingPDScansForInhomogeneityCorrection.html) in T1w data.
 - [Automatic intensity inhomogeneity correction tool](http://brainvoyager.com/bv/doc/UsersGuide/Segmentation/IntensityInhomogeneityCorrection.html) is also used as an additional correction step.
+- **Caution:** The 3D data should not have strong intensity differences, in other words good inhomogeneity correction is crucial.  
+*TODO:* Put some example images with inhomogeneity problem and corrected version of it.
 
 ### Problem:
 Following the [advanced segmentation pipeline in Brainvoyager](http://support.brainvoyager.com/volume-space/57-segmentation-advanced-tools/46-users-guide-advanced-segmentation-tools.html), it can be seen that the GM labels are not correct in some areas.
