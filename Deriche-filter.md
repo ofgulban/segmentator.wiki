@@ -14,3 +14,6 @@ python setup.py build_ext --inplace
 ```bash
 python segmentator.py /path/to/file.nii.gz --gramag /path/to/file_graMag.nii.gz
 ```
+
+*TODO:* Put a an image here showing input and the output.  
+*TODO:* Put a another image showing the result of different alpha values.
