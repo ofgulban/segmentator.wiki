@@ -8,8 +8,6 @@ For instance **skull stripping** makes a noticeable difference:
 
 Another crucial step is to remove the **intensity inhomogeneities** in the data. For instance see the effect of strong inhomogeneity:
 
-(TODO: picture here, before bias field removal)
-
-(TODO: picture here, after bias field removal)
+<img src="pictures/preprocessing_fig1_intensity_inhomogeneity.gif">
 
 Smudged looking 2D histograms are less useful to separate the tissues.
