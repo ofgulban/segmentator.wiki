@@ -44,5 +44,5 @@ After this operation -*tighter brain extraction* if you wish-, GM will not be ov
 **Tip I:** Rather than doing the advanced segmentation again, the tight brain mask can also be used on the resulting segmentation (WM-GM).  
 **Tip II:** Try using [erosion](https://en.wikipedia.org/wiki/Erosion_(morphology)) & [dilation](https://en.wikipedia.org/wiki/Dilation_(morphology)) operations on the mask exported from Segmentator to get rid of the wispy tendril structures. *TODO:* add a gist here for an example using scipy.ndimage.morphology and nibabel.  
 **Tip III:** In step 2, gradient magnitude image can be computed using [[Deriche filter|Deriche-filter]] as an alternative.  
-**Tip IV:** [V16 files can be converted to nifti](https://gist.github.com/ofgulban/42c38f6e6a05d65486ff1cbe5fd2a06d) to have higher precision than 8-bit unsigned integer precision of VMR files in Brainvoyager.
+**Tip IV:** [V16 files can be converted to nifti](https://gist.github.com/ofgulban/42c38f6e6a05d65486ff1cbe5fd2a06d) to have higher precision than 8-bit unsigned integer precision of VMR files in Brainvoyager.  
 **Tip V:** [FSL-FAST](https://fsl.fmrib.ox.ac.uk/fsl/fslwiki/FAST) by itself does a pretty good job on GM too for this data.
