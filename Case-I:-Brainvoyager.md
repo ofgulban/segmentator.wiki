@@ -1,5 +1,12 @@
 Segmentator can be used to fix the overgrown outer gray matter (GM) border in [Brainvoyager](http://www.brainvoyager.com/).
 
+### Software
+
+| Package                                      | Tested version |
+|----------------------------------------------|----------------|
+| [Brainvoyager](http://www.brainvoyager.com/) | 20.2 / QX 3.2  |
+| [Segmentator](http://matplotlib.org/)        | 1.1.0          |
+
 ### Data:
 Siemens 7T scanner, MPRAGE T<sub>1</sub>-weighted and PD images, 0.7mm isotropic
 - PD scans are used to correct for the [spatial intensity inhomogeneities](http://www.brainvoyager.com/bvqx/doc/UsersGuide/HighResDataAnalysis/UsingPDScansForInhomogeneityCorrection.html) in T1w data.
@@ -38,3 +45,4 @@ After this operation -*tighter brain extraction* if you wish-, GM will not be ov
 **Tip II:** Try using [erosion](https://en.wikipedia.org/wiki/Erosion_(morphology)) & [dilation](https://en.wikipedia.org/wiki/Dilation_(morphology)) operations on the mask exported from Segmentator to get rid of the wispy tendril structures. *TODO:* add a gist here for an example using scipy.ndimage.morphology and nibabel.  
 **Tip III:** In step 2, gradient magnitude image can be computed using [[Deriche filter|Deriche-filter]] as an alternative.  
 **Tip IV:** [V16 files can be converted to nifti](https://gist.github.com/ofgulban/42c38f6e6a05d65486ff1cbe5fd2a06d) to have higher precision than 8-bit unsigned integer precision of VMR files in Brainvoyager.
+**Tip V:** [FSL-FAST](https://fsl.fmrib.ox.ac.uk/fsl/fslwiki/FAST) by itself does a pretty good job on GM too for this data.
