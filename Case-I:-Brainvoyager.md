@@ -2,10 +2,10 @@ Segmentator can be used to fix the overgrown outer gray matter (GM) border in [B
 
 ### Software
 
-| Package                                      | Tested version |
-|----------------------------------------------|----------------|
-| [Brainvoyager](http://www.brainvoyager.com/) | 20.2 / QX 3.2  |
-| [Segmentator](http://matplotlib.org/)        | 1.1.0          |
+| Package                                                     | Tested version |
+|-------------------------------------------------------------|----------------|
+| [Brainvoyager](http://www.brainvoyager.com/)                | 20.2 / QX 3.2  |
+| [Segmentator](https://github.com/ofgulban/segmentator/wiki) | 1.1.0          |
 
 ### Data:
 Siemens 7T scanner, MPRAGE T<sub>1</sub>-weighted and PD images, 0.7mm isotropic
