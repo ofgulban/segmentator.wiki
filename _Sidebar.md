@@ -8,7 +8,7 @@
 * [[Controls]]
 * [[General Preprocessing]]
 
-**How to use**
+**How/When to use**
 * [[Case I: Brainvoyager]]
 * [[Case II: FSL-FAST]]
 * [[Case III: Freesurfer]]
