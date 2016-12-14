@@ -7,5 +7,5 @@ This project is licensed under [GNU Geneal Public License Version 3](http://www.
 **Caution:** Please see the [[general preprocessing | General Preprocessing]] page before using this application.  
 
 ___
-Currently Segmentator can be cited as:  
+Currently Segmentator v1.1.0 can be cited as:  
 - Omer Faruk Gulban, & Marian Schneider. (2016). segmentator: v1.1.0. Zenodo. [![DOI](https://zenodo.org/badge/59303623.svg)](https://zenodo.org/badge/latestdoi/59303623)
