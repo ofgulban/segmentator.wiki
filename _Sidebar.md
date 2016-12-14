@@ -10,7 +10,8 @@
 
 **How to use**
 * [[Case I: Brainvoyager]]
-* [[Case II: Freesurfer]]
+* [[Case II: FSL-FAST]]
+* [[Case III: Freesurfer]]
 
 **Advanced features**
 
