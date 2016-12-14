@@ -37,4 +37,4 @@ This work can also be done by using Segmentator, much less laboriously:
 ```fslmaths /path/to/file.nii.gz -mas /path/to/mask.nii.gz /path/to/file_masked.nii.gz```
 
 After this operation -*tighter brain extraction* if you wish-, outer GM regions looks more plausible.  
-<img src="pictures/howto_case2_fig3.gif", width=625>
+<img src="pictures/howto_case2_fig3.gif", width=800>
