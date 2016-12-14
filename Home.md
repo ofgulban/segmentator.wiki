@@ -8,4 +8,4 @@ This project is licensed under [GNU Geneal Public License Version 3](http://www.
 
 ___
 Currently Segmentator can be cited as:  
-Omer Faruk Gulban, & Marian Schneider. (2016). segmentator: v1.1.0. Zenodo. [![DOI](https://zenodo.org/badge/59303623.svg)](https://zenodo.org/badge/latestdoi/59303623)
+- Omer Faruk Gulban, & Marian Schneider. (2016). segmentator: v1.1.0. Zenodo. [![DOI](https://zenodo.org/badge/59303623.svg)](https://zenodo.org/badge/latestdoi/59303623)
