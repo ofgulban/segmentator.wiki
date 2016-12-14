@@ -18,6 +18,7 @@ FSL-FAST usually does a pretty good job to estimate gray matter. However a quick
 ### Problem:
 
 GM labels are quite noisy on the outer GM regions. Wispy structures can be seen:  
+
 <img src="pictures/howto_case2_fig1A.png", width=625>  
 <img src="pictures/howto_case2_fig1B.png", width=625>  
 
