@@ -7,13 +7,13 @@ FSL-FAST usually does a pretty good job to estimate gray matter. However a quick
 | [FSL-FAST](https://fsl.fmrib.ox.ac.uk/fsl/fslwiki/FAST)     | 5.0.9          |
 | [Segmentator](https://github.com/ofgulban/segmentator/wiki) | 1.1.0          |
 
-### Data (WIP):
- TODO: MPRAGE...
+### Data:
+ (TODO: MPRAGE...
 
 - T1w divided by PD
 - bet
 - fast with 4 classes (export restored image)
-- merge 2 classes to create GM
+- merge 2 classes to create GM)
 
 ### Problem:
 
