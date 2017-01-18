@@ -48,4 +48,6 @@ Because thin stretches of white matter have a high spatial frequency, Segmentato
 <img src="pictures/howto_case4_fig04.png", width=625>
 
 The eroded white matter mask is shown in red in the above image & the newly Segmentator mask in yellow. As you can see, the new mask selectively captures thin white matter regions. After the Gaussian smoothing of the white matter mask, thin stretches of white matter are characterised by low intensity and gradient magnitude (below the main arc). Therefore, they can be separated, and the resulting mask can be used to restore erroneously eroded white matter:
-```fslmaths /path/to/eroded_wm_mask.nii -add /path/to/new_image.nii -bin /path/to/corrected_wm_mask.nii```
+```
+fslmaths /path/to/eroded_wm_mask.nii -add /path/to/new_image.nii -bin /path/to/corrected_wm_mask.nii
+```
