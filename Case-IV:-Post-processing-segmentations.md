@@ -1,4 +1,4 @@
-{Segmentator can be used for post-processing of existing segmentations, making use of the spatial frequency spectrum of the segmentation image.}
+Segmentator can be used for post-processing of existing segmentations, making use of the spatial frequency spectrum of the segmentation image.
 
 ### Software
 
