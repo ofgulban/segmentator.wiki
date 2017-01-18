@@ -1,4 +1,4 @@
-FSL-FAST usually does a pretty good job to estimate gray matter. However a quick cleaning operation on the outer gray matter boundary with Segmentator can give it a solid finishing touch .
+FSL-FAST usually does a pretty good job to estimate gray matter. However a quick cleaning operation on the outer gray matter boundary with Segmentator can give it a solid finishing touch.
 
 ### Software
 
