@@ -31,7 +31,7 @@ The fact that the white-matter border is overestimated in some locations while i
 
 Because thin stretches of white matter have a high spatial frequency, Segmentator can be used to identify and restore such erroneously eroded white matter regions:
 
-1. Slightly smooth the white matter binary mask (applying a Gaussian filter with FWHM of 0.3 mm two times in succession on data with a resolution of 0.35 mm isotropic in this example - the optimal smoothing kernel depends on the resolution of your data):
+1. Slightly smooth the white matter binary mask (applying a Gaussian filter with FWHM of 0.3 mm two times in succession on data with a resolution of 0.35 mm isotropic in this example - the optimal smoothing kernel depends on the resolution of your data):  
 ```fslmaths /path/to/file.nii -s 0.3 -s 0.3 /path/to/filtered_file.nii```
 
 2. Load the data to Segmentator:  
