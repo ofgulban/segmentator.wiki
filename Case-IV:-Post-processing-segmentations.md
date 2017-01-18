@@ -6,7 +6,7 @@ Segmentator can be used for post-processing of existing segmentations, making us
 |-----------------------------------------------------------------|----------------|
 | [FSL-fslmaths](http://fsl.fmrib.ox.ac.uk/fsl/fslwiki/Fslutils/) | 5.0.9          |
 | [FSL-fslview](http://fsl.fmrib.ox.ac.uk/fsl/fslview/)           | 4.0.1          |
-| [skimage](http://scikit-image.org/)                             | 0.12.3          |
+| [scikit-image](http://scikit-image.org/)                        | 0.12.3         |
 | [Segmentator](https://github.com/ofgulban/segmentator/wiki)     | 1.1.0          |
 
 ### Data:
