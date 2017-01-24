@@ -14,6 +14,9 @@
 * [[Case III: Freesurfer]]
 * [[Case-IV: Post-processing segmentations]]
 
+** After Segmentator **
+* [[Morphological operations]]
+
 **Advanced features**
 
 * [[Deriche filter]]
