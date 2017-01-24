@@ -16,6 +16,6 @@
 **After Segmentator**
 * [[Morphological operations]]
 
-**Advanced features**
+**Experimental features**
 * [[Deriche filter]]
 * [[Normalized graph cuts]]
