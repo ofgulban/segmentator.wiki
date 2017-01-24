@@ -3,7 +3,6 @@
 * [[References]]
 
 **Getting started**
-
 * [[Installation]]
 * [[Controls]]
 * [[General Preprocessing]]
@@ -14,10 +13,9 @@
 * [[Case III: Freesurfer]]
 * [[Case-IV: Post-processing segmentations]]
 
-** After Segmentator **
+**After Segmentator**
 * [[Morphological operations]]
 
 **Advanced features**
-
 * [[Deriche filter]]
 * [[Normalized graph cuts]]
