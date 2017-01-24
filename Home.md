@@ -1,4 +1,4 @@
-[DOI](https://zenodo.org/badge/59303623.svg)](https://zenodo.org/badge/latestdoi/59303623)
+[![DOI](https://zenodo.org/badge/59303623.svg)](https://zenodo.org/badge/latestdoi/59303623)
 
 [Segmentator](https://github.com/ofgulban/segmentator) is a free and open-source package for multi-dimensional data exploration and segmentation for 3D images. This application is mainly developed and tested using ultra-high field magnetic resonance imaging (MRI) brain data.
 
@@ -10,4 +10,4 @@ This project is licensed under [GNU Geneal Public License Version 3](http://www.
 
 ___
 Currently Segmentator (v1.1.0) can be cited as:  
-- Omer Faruk Gulban, & Marian Schneider. (2016). segmentator: v1.1.0. Zenodo. http://doi.org/10.5281/zenodo.157996 [!
+- Omer Faruk Gulban, & Marian Schneider. (2016). Segmentator: v1.1.0. Zenodo. http://doi.org/10.5281/zenodo.157996 
