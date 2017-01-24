@@ -29,4 +29,6 @@ save(out, basename + "_opening_closing.nii.gz")
 print 'Morphology operations are done.'
 ```
 
+For further information, see [scipy.ndimage.morphology](https://docs.scipy.org/doc/scipy-0.16.1/reference/ndimage.html#module-scipy.ndimage.morphology).
+
 TODO: Images to demonstrate before/after morphological operations.
