@@ -7,7 +7,7 @@ The goal is to provide a complementary tool to the already available brain tissu
 
 This project is licensed under [GNU Geneal Public License Version 3](http://www.gnu.org/licenses/gpl.html).
 
-**Caution:** Please see the [[general preprocessing | General Preprocessing]] page before using this application.  
+**Before you start:** Please see [[controls | Controls]] and [[general preprocessing | General Preprocessing]] page after the [[installation | Installation]].  
 
 ___
 Currently Segmentator (v1.1.0) can be cited as:  
