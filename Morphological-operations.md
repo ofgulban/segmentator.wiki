@@ -1,4 +1,4 @@
-After creating a mask with Segmentator, morphological operations can be used to further *polish* the mask.
+After creating a mask with Segmentator, morphological operations can be used to improve the mask.
 
 Here is an [example script](https://gist.github.com/ofgulban/21f9b257de849c546f34863aa26f3dd3) to perform [opening](https://en.wikipedia.org/wiki/Opening_(morphology)) and [closing](https://en.wikipedia.org/wiki/Closing_(morphology)) operations:
 
