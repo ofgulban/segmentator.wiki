@@ -11,7 +11,7 @@ Segmentator can be used for post-processing of existing segmentations, making us
 
 ### Data:
 
-- Existing white-matter segmentation (binary mask)
+- Existing white-matter segmentation (binary mask).
 
 ### Problem:
 
