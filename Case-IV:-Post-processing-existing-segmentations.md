@@ -40,6 +40,7 @@ Because thin stretches of white matter have a high spatial frequency, Segmentato
 3. Use the "Lasso" tool to select a region under the arc in the 2D histogram:  
 
 <img src="pictures/howto_case4_fig03.png", width=625>
+
 4. Save the mask (red voxels in the image browser) using *Export Nifti* button.
 
 5. Open the eroded white matter mask and the newly created Segmentator mask in fslview:
