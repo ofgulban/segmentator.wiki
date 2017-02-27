@@ -5,6 +5,6 @@ python segmentator.py /path/to/brain.finalsurfs.nii.gz --percmin 0 --percmax 100
 ```
 
 Otherwise you may end up seeing the 2D histogram with many empty bins.  
-<img src="pictures/howto_case3_anim1.gif", width=625>  
+<img src="pictures/howto_case3_anim1.gif", width=400>  
 
 ... (work in progress) ...
