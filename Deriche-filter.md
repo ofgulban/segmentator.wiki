@@ -1,19 +1,19 @@
 ### Deriche filter gradient magnitude
-**1. Make sure you have [cython](http://cython.org/) (tested version 0.24.1).**
+**1.  Make sure you have [cython](http://cython.org/) (tested version 0.24.1).**
 ```bash
 pip install cython
 ```
 
-**2. Change directory to segmentator folder and run:**
+**2.  Change directory to segmentator folder and run:**
 ```bash
 cd /path/to/segmentator/
 python setup.py build_ext --inplace
 ```
 
-**3. You can use Deriche gradient magnitude by adding '--gramag' argument:**
+**3.  You can use Deriche gradient magnitude by adding '--gramag' argument:**
 ```bash
 python segmentator.py /path/to/file.nii.gz --gramag /path/to/file_graMag.nii.gz
 ```
 
-*TODO:* Put a an image here showing input and the output.  
+*TODO:* Put a an image here showing input and the output.
 *TODO:* Put a another image showing the result of different alpha values.
