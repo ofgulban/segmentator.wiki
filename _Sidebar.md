@@ -19,3 +19,4 @@
 **Experimental features**
 * [[Deriche filter]]
 * [[Normalized graph cuts]]
+* [[Compositional multi-image exploration]]
