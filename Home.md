@@ -10,5 +10,5 @@ This project is licensed under [GNU General Public License Version 3](http://www
 **Before you start:** Please see [[controls | Controls]] and [[general preprocessing | General Preprocessing]] pages after the [[installation | Installation]].  
 
 ___
-####Cite as:
+#### Cite as:
 - Omer Faruk Gulban, Marian Schneider, 2016. Segmentator: v1.1.0. doi:10.5281/zenodo.157996
