@@ -5,7 +5,7 @@
 
 The goal is to provide a complementary tool to the already available brain tissue segmentation methods (to the best of our knowledge) in other software packages (FSL, Freesurfer, SPM, Brainvoyager, ITK-Snap, MIPAV).
 
-<img src="https://github.com/ofgulban/segmentator/blob/devel/logo/logo.png" width=600>
+<img src="https://github.com/ofgulban/segmentator/blob/devel/logo/logo.png">
 
 This project is licensed under [GNU General Public License Version 3](http://www.gnu.org/licenses/gpl.html).
 
