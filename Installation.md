@@ -32,6 +32,8 @@ You should see something like this soon after:
 Try **dragging the red circle** around and changing some sliders.
 
 You can even directly **draw with the lasso** tool on the left panel by turning it on.
+
+**5. Post in our [github issues](https://github.com/ofgulban/segmentator/issues) if you have any problem during the installation.**
 ___
 **Dependencies for advanced features (optional):**
 - [scikit-image](http://scikit-image.org/), for [[normalized graph cuts|Normalized graph cuts]]. However you should install it from [this fork](https://github.com/ofgulban/scikit-image) for the required functionality. If you are scared of messing up your current python modules consider using [miniconda](http://conda.pydata.org/miniconda.html) with [virtual python environments](http://conda.pydata.org/docs/using/envs.html).
