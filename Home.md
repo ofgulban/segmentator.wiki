@@ -5,8 +5,6 @@
 
 The goal is to provide a complementary tool to the already available brain tissue segmentation methods (to the best of our knowledge) in other software packages (FSL, Freesurfer, SPM, Brainvoyager, ITK-Snap, MIPAV).
 
-<img src="pictures/preprocessing_fig1_intensity_inhomogeneity.gif">
-
 This project is licensed under [GNU General Public License Version 3](http://www.gnu.org/licenses/gpl.html).
 
 **Before you start:** Please see [[controls | Controls]] and [[general preprocessing | General Preprocessing]] pages after the [[installation | Installation]].  
