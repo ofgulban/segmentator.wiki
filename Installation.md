@@ -7,9 +7,7 @@
 | [NiBabel](http://nipy.org/nibabel/)  | 2.1.0          |
 
 You might use:
- ```pip install numpy matplotlib nibabel```
-
-or if you have [neurodebian](http://neuro.debian.net/):
+ ```pip install numpy matplotlib nibabel``` or if you have [neurodebian](http://neuro.debian.net/):
 ```sudo apt-get install python-numpy python-matplotlib python-nibabel```
 
 **2. Download the latest release of Segmentator (v1.2.0) from [here](https://github.com/ofgulban/segmentator/releases) or clone it with git.**
