@@ -12,20 +12,18 @@ You might use:
 or if you have [neurodebian](http://neuro.debian.net/):
 ```sudo apt-get install python-numpy python-matplotlib python-nibabel```
 
-**2. Download the latest release of Segmentator from [here](https://github.com/ofgulban/segmentator/releases).**
+**2. Download the latest release of Segmentator (v1.2.0) from [here](https://github.com/ofgulban/segmentator/releases) or clone it with git.**
 
-Or clone it with git.
-
-**3. Open terminal/command line and change directory to Segmentator folder.**
+**3. Open terminal/command line and change directory to Segmentator folder:**
 
 ```
 cd /path/to/segmentator/
 python setup.py install
 ```
 
-**4. Call segmentator.py with path to your [nifti](https://en.wikipedia.org/wiki/List_of_file_formats "Neuroimaging Informatics Technology Initiative (NIfTI)") file.**
+**4. Call segmentator.py with path to your [nifti](https://en.wikipedia.org/wiki/List_of_file_formats "Neuroimaging Informatics Technology Initiative (NIfTI)") file:**
 
-```python segmentator.py /path/to/mydata/file.nii.gz```
+```segmentator /path/to/mydata/file.nii.gz```
 
 You should see something like this soon after:
 
