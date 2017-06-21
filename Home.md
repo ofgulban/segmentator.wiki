@@ -1,6 +1,3 @@
-<img src="pictures/preprocessing_fig1_intensity_inhomogeneity.gif">
-
-
 [![DOI](https://zenodo.org/badge/59303623.svg)](https://zenodo.org/badge/latestdoi/59303623)
 [![Gitter chat](https://badges.gitter.im/gitterHQ/gitter.png)](https://gitter.im/segmentator/Lobby)
 
