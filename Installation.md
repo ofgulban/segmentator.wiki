@@ -18,7 +18,10 @@ Or clone it with git.
 
 **3. Open terminal/command line and change directory to Segmentator folder.**
 
-```cd /path/to/segmentator/```
+```
+cd /path/to/segmentator/
+python setup.py install
+```
 
 **4. Call segmentator.py with path to your [nifti](https://en.wikipedia.org/wiki/List_of_file_formats "Neuroimaging Informatics Technology Initiative (NIfTI)") file.**
 
