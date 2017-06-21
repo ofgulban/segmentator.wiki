@@ -5,12 +5,13 @@
 
 The goal is to provide a complementary tool to the already available brain tissue segmentation methods (to the best of our knowledge) in other software packages (FSL, Freesurfer, SPM, Brainvoyager, ITK-Snap, MIPAV).
 
+See the [installation instructions](https://github.com/ofgulban/segmentator/wiki/Installation).
+
 <img src="https://github.com/ofgulban/segmentator/blob/master/logo/logo.png">  
 
 This project is licensed under [GNU General Public License Version 3](http://www.gnu.org/licenses/gpl.html).
 
-**Before you start:** Please see [[controls | Controls]] and [[general preprocessing | General Preprocessing]] pages after the [[installation | Installation]].  
-
+**Before you start:** See the [[installation | Installation]], [[controls | Controls]] and [[general preprocessing | General Preprocessing]].  
 ___
 #### Cite as:
-- Omer Faruk Gulban, Marian Schneider, 2016. Segmentator: v1.1.0. doi:10.5281/zenodo.157996
+- Please use our [Zenodo DOI](https://zenodo.org/badge/latestdoi/59303623).
