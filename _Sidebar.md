@@ -18,5 +18,5 @@
 
 **Experimental features**
 * [[Normalized graph cuts]]
-* [[Compositional multi-image exploration]]
+* [[Compositional 2D histograms]]
 * [[Deriche filter]]
