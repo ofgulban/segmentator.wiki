@@ -11,7 +11,7 @@
 * [[Case I: Brainvoyager]]
 * [[Case II: FSL-FAST]]
 * [[Case III: Freesurfer]]
-* [[Case-IV: Post-processing existing segmentations]]
+* [[Case IV: Post-processing existing segmentations]]
 
 **After Segmentator**
 * [[Morphological operations]]
