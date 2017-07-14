@@ -17,7 +17,9 @@ for the usage, see ```segmentator -h``` under ```--ncut_prepare```
 
 **4. Run segmentator with --ncut argument.**
 
-```segmentator /path/to/mydata/file.nii.gz --ncut /path/to/mydata/file_volHist_ncut.nii.gz```
+```
+segmentator /path/to/mydata/file.nii.gz --ncut /path/to/mydata/file_volHist_ncut.nii.gz
+```
 
 **5. Click on the volume histogram to explore the segmented regions.**
 Some tips:
