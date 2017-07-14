@@ -5,7 +5,7 @@ If you are worrying about messing up your current python modules consider using 
 
 **2. Create volume histogram counts '_volHist.npy' file.**
 
-You can either use ```segmentator --nogui \path\to\file.nii.gz```).
+You can either use ```segmentator \path\to\file.nii.gz --nogui```).
 
 or use 'Export Hist' button in the GUI.
 
