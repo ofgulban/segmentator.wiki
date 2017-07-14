@@ -33,4 +33,4 @@ Some tips:
 <img src="pictures/segmentator_ncut.gif"  width="600">
 
 ___
-**Note**: Empty bins can be problematic for ncut if the data range is not adjusted for it. For instance having uint8 data and using scaling factor of 500 will results in a 2D histograms with white stripe patterns in other words *empty bins*. You can instead use scaling factor of 255 with --scale argument.
+**Note**: [Empty bins](/ofgulban/segmentator/wiki/Case-III%3A-Freesurfer) can be problematic for ncut if the data range is not adjusted for it. For instance having uint8 data and using scaling factor of 500 will results in a 2D histograms with white stripe patterns in other words *empty bins*. You can instead use scaling factor of 255 with --scale argument.
