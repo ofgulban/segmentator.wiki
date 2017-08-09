@@ -5,6 +5,7 @@
 | [NumPy](http://www.numpy.org/)       | 1.11.1         |
 | [matplotlib](http://matplotlib.org/) | 1.5.3          |
 | [NiBabel](http://nipy.org/nibabel/)  | 2.1.0          |
+| [SciPy](http://scipy.org/)           | 0.19.0         |
 
 You might use:
  ```pip install numpy matplotlib nibabel``` or if you have [neurodebian](http://neuro.debian.net/):
