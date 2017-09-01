@@ -7,7 +7,7 @@ Segmentator can be used for post-processing of existing segmentations, making us
 | [FSL-fslmaths](http://fsl.fmrib.ox.ac.uk/fsl/fslwiki/Fslutils/) | 5.0.9          |
 | [FSL-fslview](http://fsl.fmrib.ox.ac.uk/fsl/fslview/)           | 4.0.1          |
 | [scikit-image](http://scikit-image.org/)                        | 0.12.3         |
-| [Segmentator](https://github.com/ofgulban/segmentator/wiki)     | 1.1.0          |
+| [Segmentator](https://github.com/ofgulban/segmentator/wiki)     | 1.2.0          |
 
 ### Data:
 
@@ -35,7 +35,7 @@ Because thin stretches of white matter have a high spatial frequency, Segmentato
 ```fslmaths /path/to/file.nii -s 0.3 -s 0.3 /path/to/filtered_file.nii```
 
 2. Load the data to Segmentator:
-```python ~/segmentator.py /path/to/filtered_file.nii```
+```segmentator /path/to/filtered_file.nii```
 
 3. Use the "Lasso" tool to select a region under the arc in the 2D histogram:
 <img src="pictures/howto_case4_fig03.png" width=625>
