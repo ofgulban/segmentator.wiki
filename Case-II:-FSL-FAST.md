@@ -30,7 +30,7 @@ Outer GM boundary should be fixed for the operations assuming correct GM segment
 This work can also be done by using Segmentator, much less laboriously:
 
 1.  Load the data to Segmentator:
-```python ~/segmentator.py /path/to/file.nii```
+```segmentator /path/to/file.nii```
 2.  Position the red circular mask in the 2D Histogram (left panel) in a way to leave out the unwanted tissues (e.g vessels and pial surface) in the image browser (right panel). Like in the figure below:
 <img src="pictures/howto_case2_fig2.png" width=600>
 4.  Save the mask (red voxels in the image browser) using *Export Nifti* button.
