@@ -5,7 +5,7 @@ FSL-FAST usually does a pretty good job to estimate gray matter. However a quick
 | Package                                                     | Tested version |
 |-------------------------------------------------------------|----------------|
 | [FSL-FAST](https://fsl.fmrib.ox.ac.uk/fsl/fslwiki/FAST)     | 5.0.9          |
-| [Segmentator](https://github.com/ofgulban/segmentator/wiki) | 1.1.0          |
+| [Segmentator](https://github.com/ofgulban/segmentator/wiki) | 1.2.0          |
 
 ### Data:
  (TODO: MPRAGE...
