@@ -1,3 +1,5 @@
+**This feature is currently archived in future folder (devel branch).**
+
 ### Deriche filter gradient magnitude
 **1.  Make sure you have [cython](http://cython.org/) (tested version 0.24.1).**
 ```bash
