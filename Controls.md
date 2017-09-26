@@ -4,6 +4,7 @@
 *   Increase transparency: _e_
 *   Decrease transparency: _q_
 *   Toggle transparency: _w_
+*   Toggle highlights: _h_ (**New in v1.3.0**)
 
 #### Right panel
 *   Move: _left click_ and drag the mask.
