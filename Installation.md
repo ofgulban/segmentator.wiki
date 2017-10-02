@@ -1,9 +1,9 @@
-**1. Make sure you have [Python 2.7](https://www.python.org/download/releases/2.7/) and [pip](https://pip.pypa.io/en/stable/installing/) installed**:
+**1. Make sure you have [Python 2.7](https://www.python.org/download/releases/2.7/) and [pip](https://pip.pypa.io/en/stable/installing/) installed**
 
 **2. Download the latest release of Segmentator (v1.3.0) from [here](https://github.com/ofgulban/segmentator/releases) or clone it using git.**
 
 
-**3. Install the dependencies:**:
+**3. Install the dependencies:**
 
 | Package                              | Tested version |
 |--------------------------------------|----------------|
