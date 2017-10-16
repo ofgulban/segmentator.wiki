@@ -1,4 +1,4 @@
-**This feature is currently archived in future folder (devel branch).**
+**We are currently not using this feature therefore it is archived in ```segmentator/future``` folder.**
 
 ### Deriche filter gradient magnitude
 **1.  Make sure you have [cython](http://cython.org/) (tested version 0.24.1).**
