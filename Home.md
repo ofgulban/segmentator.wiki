@@ -12,5 +12,6 @@ This project is licensed under [GNU General Public License Version 3](http://www
 
 **Before you start:** See the [[installation | Installation]], [[controls | Controls]] and [[general preprocessing | General Preprocessing]].
 ___
-#### Cite as:
-- Please use our [Zenodo DOI](https://zenodo.org/badge/latestdoi/59303623).
+### Citation:
+- Our preprint can be accessed from __[this link.](http://biorxiv.org/cgi/content/short/245738v1)__
+- Released versions of this package can be cited by using our __[Zenodo DOI](https://zenodo.org/badge/latestdoi/59303623).__
