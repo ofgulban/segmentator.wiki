@@ -3,6 +3,17 @@
 
 If you are worrying about messing up your current python modules consider using [miniconda](http://conda.pydata.org/miniconda.html) with [virtual python environments](http://conda.pydata.org/docs/using/envs.html).
 
+Copy or clone the scikit-image fork. Open a terminal. Cd to the scikit-image folder.
+  * (after activating your virtual environment) install cython:
+```
+pip install cython==0.25
+```
+  * then install scikit-image
+```
+python setup.py install
+```
+ 
+
 **2. Create volume histogram counts '_volHist.npy' file.**
 
 You can either use ```segmentator \path\to\file.nii.gz --nogui```).
