@@ -3,7 +3,12 @@
 
 If you are worrying about messing up your current python modules consider using [miniconda](http://conda.pydata.org/miniconda.html) with [virtual python environments](http://conda.pydata.org/docs/using/envs.html).
 
-Copy or clone the scikit-image fork. Open a terminal. Cd to the scikit-image folder.
+Copy or clone the scikit-image fork. Open a terminal.
+
+  * Change directory to the scikit-image folder.
+```
+cd /path/to/scikit-image
+```
   * (after activating your virtual environment) install cython:
 ```
 pip install cython==0.25
