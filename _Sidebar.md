@@ -5,6 +5,7 @@
 
 **Getting started**
 * [[General Preprocessing]]
+* [[Normalized graph cuts]]
 
 **How/When to use**
 * [[Case I: Brainvoyager]]
@@ -17,6 +18,5 @@
 * [[Morphological operations]]
 
 **Experimental features**
-* [[Normalized graph cuts]]
 * [[Compositional 2D histograms]]
 * [[Deriche filter]]
