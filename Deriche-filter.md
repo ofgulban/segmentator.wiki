@@ -19,3 +19,6 @@ python segmentator.py /path/to/file.nii.gz --gramag /path/to/file_graMag.nii.gz
 
 *TODO:* Put a an image here showing input and the output.
 *TODO:* Put a another image showing the result of different alpha values.
+
+### Reference
+* Monga, O., Deriche, R., & Rocchisani, J.-M. (1991). 3D edge detection using recursive filtering: Application to scanner images. CVGIP: Image Understanding, 53(1), 76–87. http://doi.org/10.1016/1049-9660(91)90006-B
