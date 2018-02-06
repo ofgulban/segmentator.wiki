@@ -48,5 +48,9 @@ Some tips:
 
 <img src="pictures/segmentator_ncut.gif"  width="600">
 
-___
 **Note**: [Empty bins](/ofgulban/segmentator/wiki/Case-III%3A-Freesurfer) can be problematic for ncut if the data range is not adjusted for it. For instance having uint8 data and using scaling factor of 500 will results in a 2D histograms with white stripe patterns in other words *empty bins*. You can instead use scaling factor of 255 with --scale argument.
+
+### References
+* Jianbo Shi, & Malik, J. (2000). Normalized cuts and image segmentation. IEEE Transactions on Pattern Analysis and Machine Intelligence, 22(8), 888–905. http://doi.org/10.1109/34.868688
+
+* Ip, C. Y., Varshney, A., & Jaja, J. (2012). Hierarchical exploration of volumes using multilevel segmentation of the intensity-gradient histograms. IEEE Transactions on Visualization and Computer Graphics, 18(12), 2355–2363. http://doi.org/10.1109/TVCG.2012.231
