@@ -1,4 +1,7 @@
-### Normalized graph cuts
+This is an __optional__ feature, you do not need to follow these steps if you are only interested in pre-defined widgets and free-hand lasso drawing.
+
+### Normalized graph cuts (Ncut) in Segmentator
+
 **1. Make sure that you have [scikit-image](http://scikit-image.org/) built from [this fork](https://github.com/ofgulban/scikit-image).**
 
 If you are worrying about messing up your current python modules consider using [miniconda](http://conda.pydata.org/miniconda.html) with [virtual python environments](http://conda.pydata.org/docs/using/envs.html).
