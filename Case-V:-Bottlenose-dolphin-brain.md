@@ -11,7 +11,7 @@ Segmentator can be used to remove most of the sulci from bottlenose dolphin brai
 ### Data
 - A bottlenose dolphin brain from [braincatalogue.org](http://braincatalogue.org/data/Bottlenose_dolphin/MRI-n4.nii.gz).
 
-- And a work in progress brain segmentation.
+- And a work in progress brain segmentation acquired from [brainbox](http://brainbox.pasteur.fr/mri?url=http://braincatalogue.org/data/Bottlenose_dolphin/MRI-n4.nii.gz&view=cor&slice=143) (date: 05-02-2018).
 
 <img src="pictures/howto_case5_fig01.png" width="300"/> <img src="pictures/howto_case5_fig02.png" width="300"/>
 
