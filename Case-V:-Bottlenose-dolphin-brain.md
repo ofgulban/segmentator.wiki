@@ -1,0 +1,62 @@
+__work in progress...__
+
+Segmentator can be used to remove most of the sulci from bottlenose dolphin brain segmentation instead of slice-by-slice manual removal.
+
+### Software
+| Package                                                     | Used version |
+|-------------------------------------------------------------|--------------|
+| [Segmentator](https://github.com/ofgulban/segmentator/wiki) | 1.4.0        |
+| [FSL-FAST](https://fsl.fmrib.ox.ac.uk/fsl/fslwiki/FAST)     | 5.0.9        |
+
+### Data
+- A bottlenose dolphin brain from [braincatalogue.org](http://braincatalogue.org/data/Bottlenose_dolphin/MRI-n4.nii.gz).
+
+
+- And a work in progress brain segmentation.
+<img src="pictures/howto_case5_fig01.png" width="300"/> <img src="pictures/howto_case5_fig02.png" width="300"/>
+
+### Problem
+Slice-by-slice removal of the sulci included requires a lot of time considering the highly convoluted cortical structure.
+
+### Solution
+A significant chunk of manual slice-by-slice work can be replaced by using Segmentator and a few morphological operations.
+
+1. Position the red circular mask in the 2D Histogram (left panel) in a way to leave out the unwanted tissues (e.g sulci and ventricles) in the image browser (right panel) after calling Segmentator from the command line:
+```
+segmentator /path/to/dolphin_brain.nii.gz --percmin 0 --percmax 100 --scale 255
+```
+<img src="pictures/howto_case5_fig03.gif">
+
+_Note:_ The additional flags are needed to prevent the appearance of empty bins in the 2D histogram.
+
+2. Export the binary mask of the selected voxels by clicking the `Export Nifti` button. This step will create a new nifti file in the folder of the dolphin brain.
+
+3. Apply 1 step of morphological opening followed by closing to the nifti mask acquired in the previous step (see [morphological operations page](Morphological-operations.md)). This step is done to get rid of theresidual thin structures in sulci and to patch-up small holes in white matter.
+
+4. (optional) Apply fslmaths fill holes for further patching up small holes:
+```
+fslmaths /path/to/mask_open_close.nii.gz -fillh /path/to/mask_open_close_fillh.nii.gz
+```
+
+<!-- 5. Apply [connected clusters thresholding](https://gist.github.com/ofgulban/27c4491592126dce37e97c578cbf307b) to remove residual dust-like mislabelling that might still appear inside sulci.
+```
+python connected_clusters.py /path/to/mask_open_close_fillh.nii.gz -c 200
+```
+_Note:_ This is a utility command that I have written but not included in Segmentator yet. Download the `connected_cluster.py` script in the link, `cd` to its location and execute the command `python connected_clusters.py -h` for further details of usage.
+__TODO:__ Include connected_clusters.py in Segmentator and update this entry. -->
+
+__work in progress...__
+
+5. TODO: At this point I thought that the white matter came out too patchy, therefore I have decided to grab a bigger portion of the white matter to add it to the sulci-less brain mask later:
+
+<img src="pictures/howto_case5_fig05.gif">
+
+6. TODO: Opening closing followed by a connected clusters threshold.
+
+7. TODO: a bit of dilation to WM.
+
+8. TODO: Patch up the initial mask with the later WM nifti using fslmaths
+
+9. TODO: conjucnction with brainbox cerebrum mask to incorporate the slice-by-slice manual segmentation efforts.
+
+10. TODO: Before after sulci removal gif.
