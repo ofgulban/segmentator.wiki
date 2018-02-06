@@ -12,6 +12,7 @@
 * [[Case II: FSL-FAST]]
 * [[Case III: Freesurfer]]
 * [[Case IV: Post-processing existing segmentations]]
+* [[Case V: Bottlenose dolphin brain]]
 
 **After Segmentator**
 * [[Morphological operations]]
