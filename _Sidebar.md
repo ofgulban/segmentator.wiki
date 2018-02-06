@@ -1,9 +1,9 @@
 **Intro**
 * [[Home]]
-
-**Getting started**
 * [[Installation]]
 * [[Controls]]
+
+**Getting started**
 * [[General Preprocessing]]
 
 **How/When to use**
