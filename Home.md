@@ -6,7 +6,7 @@ The goal is to provide a complementary tool to the already available brain tissu
 
 See the [installation instructions](https://github.com/ofgulban/segmentator/wiki/Installation).
 
-<img src="https://github.com/ofgulban/segmentator/blob/master/logo/logo.png">
+<img src="https://github.com/ofgulban/segmentator/blob/master/visuals/logo.png">
 
 This project is licensed under [GNU General Public License Version 3](http://www.gnu.org/licenses/gpl.html).
 
