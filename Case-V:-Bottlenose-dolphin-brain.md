@@ -22,6 +22,8 @@ Slice-by-slice removal of the sulci included requires a lot of time considering 
 ### Solution
 A significant chunk of manual slice-by-slice work can be replaced by using Segmentator and a few morphological operations. Please note that this is not to say the proposed solution _completely_ replaces the slice-by-slice manual editing but gives a significant _boost_ by providing a better starting point.
 
+0. The image homogeneity seems to be quite ok, therefore I did not perform any image inhomogeneity correction (see [general preprocessing](General-Preprocessing.md) for further details on this).
+
 1. Position the red circular mask in the 2D Histogram (left panel) in a way to leave out the unwanted tissues (e.g sulci and ventricles) in the image browser (right panel) after calling Segmentator from the command line:
 ```
 segmentator /path/to/dolphin_brain.nii.gz --percmin 0 --percmax 100 --scale 255
