@@ -7,3 +7,7 @@ This feature is to explore and interpret multiple images at once (such as T1, PD
 ... work in progress ...
 
 TODO: Put this section under 'Getting started', when it is done.
+
+### Reference
+
+- [Preprint](https://arxiv.org/abs/1705.03457)[submitted, under review]
