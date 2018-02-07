@@ -3,15 +3,16 @@ __work in progress...__
 Segmentator can be used to remove most of the sulci from bottlenose dolphin brain segmentation instead of slice-by-slice manual removal.
 
 ### Software
-| Package                                                     | Used version |
-|-------------------------------------------------------------|--------------|
-| [Segmentator](https://github.com/ofgulban/segmentator/wiki) | 1.4.0        |
-| [FSL](https://fsl.fmrib.ox.ac.uk/fsl/)                      | 5.0.9        |
+| Package                                                         | Used version |
+|-----------------------------------------------------------------|--------------|
+| [Segmentator](https://github.com/ofgulban/segmentator/wiki)     | 1.4.0        |
+| [FSL-fslmaths](http://fsl.fmrib.ox.ac.uk/fsl/fslwiki/Fslutils/) | 5.0.9        |
+| [scikit-image](http://scikit-image.org/)                        | 0.13.        |
 
 ### Data
 - A bottlenose dolphin brain from [braincatalogue.org](http://braincatalogue.org/data/Bottlenose_dolphin/MRI-n4.nii.gz).
 
-- And a work in progress brain segmentation acquired from [brainbox](http://brainbox.pasteur.fr/mri?url=http://braincatalogue.org/data/Bottlenose_dolphin/MRI-n4.nii.gz&view=cor&slice=143) [date: 2018/02/05].
+- And a work-in-progress community brain segmentation acquired from [brainbox](http://brainbox.pasteur.fr/mri?url=http://braincatalogue.org/data/Bottlenose_dolphin/MRI-n4.nii.gz&view=cor&slice=143) [date: 2018/02/05].
 
 <img src="pictures/howto_case5_fig01.png" width="300"/> <img src="pictures/howto_case5_fig02.png" width="300"/>
 
