@@ -6,7 +6,7 @@ Segmentator can be used to remove most of the sulci from bottlenose dolphin brai
 | Package                                                     | Used version |
 |-------------------------------------------------------------|--------------|
 | [Segmentator](https://github.com/ofgulban/segmentator/wiki) | 1.4.0        |
-| [FSL-FAST](https://fsl.fmrib.ox.ac.uk/fsl/fslwiki/FAST)     | 5.0.9        |
+| [FSL](https://fsl.fmrib.ox.ac.uk/fsl/)                      | 5.0.9        |
 
 ### Data
 - A bottlenose dolphin brain from [braincatalogue.org](http://braincatalogue.org/data/Bottlenose_dolphin/MRI-n4.nii.gz).
