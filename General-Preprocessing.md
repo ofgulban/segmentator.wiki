@@ -1,12 +1,12 @@
 There are some processing steps which will help to get cleaner 2D histograms. Cleaner histograms are more useful to see the fingerprints of tissues.
 
-For instance **skull stripping** makes a noticeable difference:
+1. For instance **skull stripping** makes a noticeable difference:
 
 (TODO: picture here, before bet)
 
 (TODO: picture here, after bet)
 
-Another crucial step is to remove the **intensity inhomogeneities** in the data. For instance see the effect of strong inhomogeneity:
+2. Another crucial step is to remove the **intensity inhomogeneities** in the data. For instance see the effect of strong inhomogeneity:
 
 <img src="pictures/preprocessing_fig1_intensity_inhomogeneity.gif">
 
