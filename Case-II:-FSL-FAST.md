@@ -37,4 +37,3 @@ This work can also be done by using Segmentator, much less laboriously:
 After this operation -*tighter brain extraction* if you wish-, outer GM regions looks more plausible.
 
 <img src="pictures/howto_case2_fig3.gif" width=800>
-___
