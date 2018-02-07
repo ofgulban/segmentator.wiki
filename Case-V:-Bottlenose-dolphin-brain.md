@@ -50,16 +50,24 @@ __TODO:__ Include connected_clusters.py in Segmentator and update this entry. --
 
 __work in progress...__
 
-5. TODO: At this point I thought that the white matter came out too patchy, therefore I have decided to grab a bigger portion of the white matter to add it to the sulci-less brain mask later:
+5. At this point I thought that the white matter came out too patchy, therefore I have decided to grab a bigger portion of the white matter to add it to the sulci-free brain mask later:
 
-<img src="pictures/howto_case5_fig05.gif">
+<img src="pictures/howto_case5_fig04.gif">
 
-6. TODO: Opening closing followed by a connected clusters threshold.
+6. TODO: Opening closing
 
-7. TODO: a bit of dilation to WM.
+7. TODO: Connected clusters threshold
+
+7. TODO: dilation 1 step.
 
 8. TODO: Patch up the initial mask with the later WM nifti using fslmaths
 
-9. TODO: conjucnction with brainbox cerebrum mask to incorporate the slice-by-slice manual segmentation efforts.
+9. TODO: fslmaths fillh26. Steps between 5-9 are visualized with the following animation:
 
-10. TODO: Before after sulci removal gif.
+<img src="pictures/howto_case5_fig06.gif">
+
+10. Before/after sulci removal:.
+
+<img src="pictures/howto_case5_fig07.gif">
+
+There is still quite some slice-by-slice manual work that needs to be done however I think that the total amount of effort required in the long run is significantly reduced by this sulci removal method.
