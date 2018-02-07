@@ -14,8 +14,9 @@
 * [[Case IV: Post-processing existing segmentations]]
 * [[Case V: Bottlenose dolphin brain]]
 
-**After Segmentator**
+**Utilities**
 * [[Morphological operations]]
+* [[Connected clusters]]
 
 **Experimental features**
 * [[Compositional 2D histograms]]
