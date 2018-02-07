@@ -1,19 +1,15 @@
 FSL-FAST usually does a pretty good job to estimate gray matter. However a quick cleaning operation on the outer gray matter boundary with Segmentator can give it a solid finishing touch.
 
 ### Software
-
 | Package                                                     | Tested version |
 |-------------------------------------------------------------|----------------|
 | [FSL-FAST](https://fsl.fmrib.ox.ac.uk/fsl/fslwiki/FAST)     | 5.0.9          |
 | [Segmentator](https://github.com/ofgulban/segmentator/wiki) | 1.2.0          |
 
 ### Data:
- (TODO: MPRAGE...
-
--   T1w divided by PD
--   bet
--   fast with 4 classes (export restored image)
--   merge 2 classes to create GM)
+- Brain extracted (fsl-bet) T1w divided by PDw images (3D MPRAGE, 0.7mm isotropic voxels).
+- fsl-fast with 4 classes with export restored image to acquire inhomogeneity (bias field) corrected image.
+- 2 classes are merged to create GM
 
 ### Problem:
 
