@@ -33,7 +33,7 @@ _Note:_ The additional flags are needed to prevent the appearance of empty bins 
 
 3. Apply 1 step of morphological opening followed by closing to the nifti mask acquired in the previous step (see [morphological operations page](Morphological-operations.md)). This step is done to get rid of theresidual thin structures in sulci and to patch-up small holes in white matter.
 
-4. (optional) Apply fslmaths fill holes for further patching up small holes:
+4. (optional) Apply fslmaths fill holes for further patching up:
 ```
 fslmaths /path/to/mask_open_close.nii.gz -fillh /path/to/mask_open_close_fillh.nii.gz
 ```
