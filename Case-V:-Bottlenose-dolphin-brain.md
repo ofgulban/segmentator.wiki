@@ -7,7 +7,7 @@ Segmentator can be used to remove most of the sulci from [bottlenose dolphin](ht
 |-----------------------------------------------------------------|--------------|
 | [Segmentator](https://github.com/ofgulban/segmentator/wiki)     | 1.4.0        |
 | [FSL-fslmaths](http://fsl.fmrib.ox.ac.uk/fsl/fslwiki/Fslutils/) | 5.0.9        |
-| [scikit-image](http://scikit-image.org/)                        | 0.13.        |
+| [scikit-image](http://scikit-image.org/)                        | 0.13.0       |
 
 ### Data
 - A bottlenose dolphin brain from [braincatalogue.org](http://braincatalogue.org/data/Bottlenose_dolphin/MRI-n4.nii.gz).
@@ -68,10 +68,10 @@ fslmaths /path/to/mask_1.nii.gz -add /path/to/mask_2.nii.gz -bin /path/to/merged
 fslmaths /path/to/mask.nii.gz fillh26 /path/to/mask_fillh.nii.gz
 ```
 
-11. Final 1 step dilation for thinner sulci.
-
-Steps between 5-9 are visualized:
+Steps between 6-10 are visualized:
 <img src="pictures/howto_case5_fig06.gif">
+
+11. Final 1 step dilation for thinner sulci.
 
 ### Conclusion:
 
