@@ -1,5 +1,3 @@
-__page under construction, formatting changes can occur frequently...__
-
 Segmentator can be used to remove most of the sulci from [bottlenose dolphin](https://en.wikipedia.org/wiki/Bottlenose_dolphin) brain segmentation instead of slice-by-slice manual removal.
 
 ### Software
