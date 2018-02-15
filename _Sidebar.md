@@ -22,3 +22,4 @@
 **Experimental features**
 * [[Compositional 2D histograms]]
 * [[Deriche filter]]
+* [[Anisotropic diffusion based smoothing]]
