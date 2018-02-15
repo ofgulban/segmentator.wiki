@@ -1,3 +1,5 @@
+**page under construction... this feature will be integrated and documented in the upcoming Segmentator version**
+
 This feature is to explore and interpret multiple images at once (such as T1, PD, T2) using compositional data analysis methods. More documentation is on the way, in the meanwhile you can use the following script to create inputs for segmentator (ilr1 & ilr2):
 
 ... work in progress ...
