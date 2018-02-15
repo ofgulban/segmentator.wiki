@@ -1,9 +1,10 @@
 **Intro**
 * [[Home]]
-* [[Installation]]
-* [[Controls]]
+* [[Features]]
 
 **Getting started**
+* [[Installation]]
+* [[Controls]]
 * [[General Preprocessing]]
 * [[Normalized graph cuts]]
 
