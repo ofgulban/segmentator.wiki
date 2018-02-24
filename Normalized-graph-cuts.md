@@ -24,10 +24,12 @@ This is an __optional__ feature, you do not need to follow these steps if you ar
 
 2. Create volume histogram counts file (`*_volHist.npy`).
 
-    - You can either use `segmentator \path\to\file.nii.gz --nogui`
+    - You can either use `segmentator /path/to/file.nii.gz --nogui`
     - or use _'Export Hist'_ button in the GUI.
 
-3. Run `segmentator --ncut_prepare.py \path\to\file_volHist.nii.gz` to create `*_ncut.npy` file (for more details, see the help menu ```segmentator -h``` under ```--ncut_prepare``` section).
+3. Create cluster hierarchy file (`*_ncut.npy`)
+    - Use `segmentator --ncut_prepare.py /path/to/file_volHist.nii.gz`
+    - To see the parameters that can be tweaked, see the help menu ```segmentator -h``` under ```--ncut_prepare``` section.
 
 4. Run segmentator with --ncut argument.
     ```
