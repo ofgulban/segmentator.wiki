@@ -31,15 +31,10 @@ python setup.py install
 segmentator /path/to/mydata/file.nii.gz
 ```
 
-You should see something like this soon after:
+A window will pop-up soon after. Try __dragging the red circle__ around and changing some sliders:
 
-<img src="pictures/segmentator_001.png"  width="400">
+<img src="visuals/animation_01.gif" width=840 align="center" />
 
-Try **dragging the red circle** around and changing some sliders.
-
-You can also directly **draw with the lasso tool** on the left panel by turning it on.
+You can also directly __draw with the lasso tool__ on the left panel by turning it on.
 ___
 #### Post in our [github issues](https://github.com/ofgulban/segmentator/issues) if you have any problem during the installation.
-___
-**Dependencies for advanced features (optional):**
-- [scikit-image](http://scikit-image.org/), for [[normalized graph cuts|Normalized graph cuts]]. However you should install it from [this fork](https://github.com/ofgulban/scikit-image) for the required functionality. If you are scared of messing up your current python modules consider using [miniconda](http://conda.pydata.org/miniconda.html) with [virtual python environments](http://conda.pydata.org/docs/using/envs.html).
