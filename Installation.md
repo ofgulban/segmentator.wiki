@@ -33,7 +33,7 @@ segmentator /path/to/mydata/file.nii.gz
 
 A window will pop-up soon after. Try __dragging the red circle__ around and changing some sliders:
 
-<img src="visuals/animation_01.gif" width=840 align="center" />
+<img src="https://github.com/ofgulban/segmentator/blob/master/visuals/animation_01.gif">
 
 You can also directly __draw with the lasso tool__ on the left panel by turning it on.
 ___
