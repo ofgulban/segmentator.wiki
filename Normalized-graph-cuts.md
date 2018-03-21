@@ -9,9 +9,9 @@ This is an __optional__ feature, you do not need to follow these steps if you ar
         ```
         cd /path/to/scikit-image
         ```
-    - Install cython:
+    - Install requirements:
         ```
-        pip install cython==0.25
+        pip install -r requirements.txt
         ```
     - Then install the downloaded scikit-image fork:
         ```
