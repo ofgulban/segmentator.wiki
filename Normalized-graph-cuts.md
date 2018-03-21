@@ -2,7 +2,7 @@ This is an __optional__ feature, you do not need to follow these steps if you ar
 
 ## Normalized graph cuts (N-cut) in Segmentator
 
-1. Make sure that you have [scikit-image](http://scikit-image.org/) built from __[this fork](https://github.com/ofgulban/scikit-image)__. _If you are worrying about messing up your current python modules we recommend using [miniconda](http://conda.pydata.org/miniconda.html) with [virtual python environments](http://conda.pydata.org/docs/using/envs.html)._
+1. Make sure that you have [scikit-image](http://scikit-image.org/) built from __[this fork](https://github.com/ofgulban/scikit-image/tree/segmentator_dependency)__. _If you are worrying about messing up your current python modules we recommend using [miniconda](http://conda.pydata.org/miniconda.html) with [virtual python environments](http://conda.pydata.org/docs/using/envs.html)._
 
     - Copy or clone the scikit-image fork. Open a terminal.
     - Change directory to the scikit-image folder:
