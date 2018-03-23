@@ -4,7 +4,7 @@ Deriche filter can be used to estimate gradients at lower spatial scales. This f
 
 <img src="pictures/deriche_alpha_700_and_250_micron.gif">
 
-The resulting gradient magnitude images are similar to first applying a Gaussian smoothing filter to the image and then computing gradients (lower alpha = smoother gradients). It can be seen that gradient magnitude images of 700 micron data become blurrier faster than 250 micron data. This indicates that the spatial scales of the gradients can be matched by choosing different alphas. When you observe the changes, it is apparent that *700 micron data with alpha=2* provides similar gradient magnitude compared to *250 micron data with alpha=0.5*.
+The resulting gradient magnitude images are similar to first applying a Gaussian smoothing filter to the image and then computing gradients (lower alpha = smoother gradients). It can be seen that gradient magnitude images of 700 micron data become blurrier faster than 250 micron data. This indicates that the spatial scales of the gradients can be matched by choosing different alphas. When you observe the changes, it is apparent that *700 micron data with alpha=2* provides similar gradient magnitude compared to *250 micron data with alpha=1*.
 
 ### How to use
 - Use `deriche_alpha` parameter together with `deriche` gradient magnitude method:
