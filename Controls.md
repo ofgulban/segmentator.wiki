@@ -1,9 +1,9 @@
 ### General
 #### Left Panel
 *   Highlight bin: _Left click_ on the image browser.
-*   Increase transparency: _e_
-*   Decrease transparency: _q_
-*   Toggle transparency: _w_
+*   Decrease transparency: _q_ **(will change to `1` in the upcoming version 1.5.0)**
+*   Toggle transparency: _w_ **(will change to `2` in the upcoming version 1.5.0)**
+*   Increase transparency: _e_ **(will change to `3` in the upcoming version 1.5.0)**
 *   Toggle highlights: _h_ (**New in v1.3.0**)
 
 #### Right panel
