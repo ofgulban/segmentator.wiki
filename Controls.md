@@ -1,21 +1,21 @@
 ### General
-#### Left Panel
-*   Highlight bin: _Left click_ on the image browser.
-*   Decrease transparency: _q_ **(will change to `1` in the upcoming version 1.5.0)**
-*   Toggle transparency: _w_ **(will change to `2` in the upcoming version 1.5.0)**
-*   Increase transparency: _e_ **(will change to `3` in the upcoming version 1.5.0)**
-*   Toggle highlights: _h_ (**New in v1.3.0**)
+#### Right Panel
+*   Highlight bin: `Left click` on the image browser.
+*   Decrease transparency: `1` __or__ `q` _in older versions (<1.5.0)_
+*   Toggle transparency: `2` __or__ `w`  _in older versions (<1.5.0)_
+*   Increase transparency: `3` __or__ `e` _in older versions (<1.5.0)_
+*   Toggle highlights: `h` (new in v1.3.0)
 
-#### Right panel
-*   Move: _left click_ and drag the mask.
-*   Size increase: _Right click_ **or** _Up arrow_
-*   Size decrease: _Middle click_ **or** _Down arrow_
-*   Rotate (cw): _Right arrow_ **or** _ctrl + right click_
-*   Rotate (ccw): _Left arrow_ **or** _ctrl + middle click_
-*   Alternative mask view: _1_
+#### Left panel
+*   Move: `left click` and drag the mask.
+*   Size increase: `Right click` **or** `Up arrow`
+*   Size decrease: `Middle click` **or** `Down arrow`
+*   Rotate (cw): `Right arrow` **or** `ctrl + right click`
+*   Rotate (ccw): `Left arrow` **or** `ctrl + middle click`
+*   Alternative mask view: `5` or `1` _in older versions (<1.5.0)_
 
 ---
 
-### Experimental ncut feature (optional)
-*   Divide region: _Right click_
-*   Re-label region: _Left click_
+### Normalized graph cut interface (Ncut feature)
+*   Divide region: `Right click`
+*   Re-label region: `Left click`
