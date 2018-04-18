@@ -4,7 +4,7 @@
 *   Decrease transparency: `1` __or__ `q` _in older versions (<1.5.0)_
 *   Toggle transparency: `2` __or__ `w`  _in older versions (<1.5.0)_
 *   Increase transparency: `3` __or__ `e` _in older versions (<1.5.0)_
-*   Toggle highlights: `h` (new in v1.3.0)
+*   Toggle highlights: `4` __or__ `h` _in older versions (<1.5.0)_
 
 #### Left panel
 *   Move: `left click` and drag the mask.
