@@ -16,10 +16,10 @@
 * [[Case V: Bottlenose dolphin brain]]
 
 **Utilities**
-* [[Morphological operations]]
 * [[Connected clusters]]
+* [[Deriche filter]]
+* [[Morphological operations]]
+* [[Nonlinear anisotropic smoothing]]
 
 **Experimental features**
 * [[Compositional 2D histograms]]
-* [[Deriche filter]]
-* [[Nonlinear anisotropic smoothing]]

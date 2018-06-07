@@ -13,5 +13,5 @@ This project is licensed under [GNU General Public License Version 3](http://www
 **Before you start:** See the [[installation | Installation]], [[controls | Controls]] and [[general preprocessing | General Preprocessing]].
 ___
 ### Citation:
-- Our paper can be accessed from __[this link.](https://doi.org/10.1101/245738)__
+- Our paper can be accessed from __[this link.](https://doi.org/10.1371/journal.pone.0198335)__
 - Released versions of this package can be cited by using our __[Zenodo DOI](https://zenodo.org/badge/latestdoi/59303623).__
