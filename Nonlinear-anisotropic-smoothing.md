@@ -1,0 +1,26 @@
+When the images are noisy, MRI data processing steps such as coregistation or segmentation are more troublesome. A common method to suppress noise in images is to apply Gaussian smoothing. However, Gaussian smoothing blurs edges in the images, causing mixing of measurements across different tissues. This is a problem because the edges are important sources of information for coregistration and segmentation algorithms. A solution for this problem is using more sophisticated smoothing/denoising algorithms that respect the edges.
+
+An impressive edge preserving image smoothing method is non-linear anisotopic diffusion based smoothing*. Currently there are two different flavors implemented in Segmentator**:
+
+```
+segmentator_filters /path/to/image.nii.gz --smoothing STEDI --nr_iterations 10 --save_every 5
+```
+
+[TODO: Put before - after image]
+
+```
+segmentator_filters /path/to/image.nii.gz --smoothing CURED --nr_iterations 10 --save_every 5
+```
+
+[TODO: Put before - after image]
+
+### Notes
+* *:Non-linear anisotopic diffusion based smoothing refers to the definition of Weickert (1998) here. This should not be confused with what Perona & Malik (1990) which is referred to as non-linear isotropic smoothing. In Weickert's terminology
+* **: This implementation has high RAM usage. For reference, an image with 384x384x256 dimensions uses around 8 GB of memory. You can crop or mask your images for less memory consumption and faster processing.
+
+### References
+* Weickert, J. (1998). Anisotropic diffusion in image processing. Image Rochester NY, 256(3), 170. <http://doi.org/10.1.1.11.751>
+
+* Mirebeau, J.-M., Fehrenbach, J., Risser, L., & Tobji, S. (2015). Anisotropic Diffusion in ITK, 1–9. <http://arxiv.org/abs/1503.00992>
+
+* Perona, P., & Malik, J. (1990). Scale-space and edge detection using anisotropic diffusion. IEEE Transactions on Pattern Analysis and Machine Intelligence, 12(7), 629–639. <http://doi.org/10.1109/34.56205>
