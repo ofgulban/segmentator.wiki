@@ -3,16 +3,17 @@ When the images are noisy, MRI data processing steps such as coregistation or se
 An impressive edge preserving image smoothing method is non-linear anisotopic diffusion based smoothing*. Currently there are two different flavors implemented in Segmentator**:
 
 ```
-segmentator_filters /path/to/image.nii.gz --smoothing STEDI --nr_iterations 10 --save_every 5
+segmentator_filters /path/to/image.nii.gz --nr_iterations 10
 ```
 
-[TODO: Put before - after image]
+<img src="pictures/nonlinear_anisotropic_filter_01.gif" width="700">
 
+There is also a less conservative version which smooths out the noise more aggressively:
 ```
 segmentator_filters /path/to/image.nii.gz --smoothing CURED --nr_iterations 10 --save_every 5
 ```
 
-[TODO: Put before - after image]
+<img src="pictures/nonlinear_anisotropic_filter_02.gif" width="300">
 
 ### Notes
 * *:Non-linear anisotopic diffusion based smoothing refers to the definition of Weickert (1998) here. This should not be confused with what Perona & Malik (1990) which is referred to as non-linear isotropic smoothing. In Weickert's terminology
