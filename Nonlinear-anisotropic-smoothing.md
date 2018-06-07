@@ -8,6 +8,7 @@ segmentator_filters /path/to/image.nii.gz --nr_iterations 10
 
 <img src="pictures/nonlinear_anisotropic_filter_01.gif" width="700">
 
+___
 There is also a less conservative version which smooths out the noise more aggressively:
 ```
 segmentator_filters /path/to/image.nii.gz --smoothing CURED --nr_iterations 10 --save_every 5
