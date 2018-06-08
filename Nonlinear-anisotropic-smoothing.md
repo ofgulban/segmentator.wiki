@@ -17,7 +17,7 @@ segmentator_filters /path/to/image.nii.gz --smoothing CURED --nr_iterations 30 -
 
 ### Notes
 * *: Non-linear anisotopic diffusion based smoothing refers to the definition of Weickert (1998) here. This should not be confused with what Perona & Malik (1990) referred to as non-linear anisotropic smoothing. In Weickert's terminology, the method used by Perona & Malik is called non-linear _isotropic_ smoothing.
-* **: This implementation has high RAM usage. For reference, an image with 384x384x256 dimensions uses around 8 GB of memory. You can crop or mask your images for less memory consumption and faster processing.
+* **: This implementation has high RAM usage. For reference, an image with 384×384×256 voxels uses around 8 GB of memory. You can crop or mask your images for less memory consumption and faster processing.
 
 ### References
 * Weickert, J. (1998). Anisotropic diffusion in image processing. Image Rochester NY, 256(3), 170. <http://doi.org/10.1.1.11.751>
