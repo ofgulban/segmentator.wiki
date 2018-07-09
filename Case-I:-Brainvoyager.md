@@ -31,12 +31,12 @@ This work can also be done by using Segmentator, much less laboriously:
 3.  Position the red circular mask in the 2D Histogram (left panel) in a way to leave out the unwanted tissues (e.g vessels and pial surface) in the image browser (right panel). Like in the figure below.
 <img src="pictures/howto_case1_fig2.png">
 
-*TODO:* Make this figure animated by moving across slices for showing that the masking is done on the whole 3D data.
 4.  Save the mask (red voxels in the image browser) using *Export Nifti* button.
 5.  Mask the nifti file (*TODO: expand, can be done using fslmaths, nibabel + numpy or BV*).
 6.  Convert the nifti to VMR using the same plugin in Brainvoyager. Make sure that the file you want to convert back is in ```.nii``` format (unzipped), not ```.nii.gz```.
 
 After this operation -*tighter brain extraction* if you wish-, GM will not be overgrown in the advanced segmentation pipeline.
+
 <img src="pictures/howto_case1_anim01.gif">
 
 ---
