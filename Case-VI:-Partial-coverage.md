@@ -56,13 +56,13 @@ segmentator /path/to/image.nii.gz --valmin 0 --valmax 4000
 
 <img src="pictures/howto_case6_anim05.gif">
 
-Steps 4 and 5 took around 5 minutes of manual work. At this point most of the WM and GM is grabbed however there are some false positives in form of flimsy structures (eg. vessels). These false labels can be easily removed by basic morphological operations.
+Steps 4 and 5 took around 5 minutes of manual work. At this point most of the WM and GM is grabbed however there are some false positives in form of flimsy structures (eg. vessels). These false labels can be easily removed by basic [morphological operations](Morphological-operations.md).
 
 ___
 
 6. Erode 1 step to isolate thin/flimsy structures.
 
-7. Apply connected clusters thresholding to remove isolated structures.
+7. Apply [connected clusters thresholding](Connected-clusters.md) to remove isolated structures.
 
 8. Dilate 1 step to regain previous thickness.
 
@@ -72,7 +72,7 @@ Cerebrum label is looking much better now. Next step is to improve WM labels.
 
 ___
 
-9. Connected clusters thresholding on WM label.
+9. [Connected clusters thresholding](Connected-clusters.md) on WM label.
 
 10. Apply closing (1 step dilation followed by 1 step  erosion)
 
@@ -88,3 +88,6 @@ fslmaths /path/to/cerebrum.nii.gz -add /path/to/wm.nii.gz
 Steps 6 to 12 does not cost any manual time. After having a decent WM-GM tissue label file the researcher can decide to perform further manual corrections. In my experience, _some amount of manual slice-by-slice correction is always needed_ to have accurate and precise gray matter definition for layer-fMRI research.
 
 <img src="pictures/howto_case6_anim08.gif">
+
+___
+__TODO:__ For convenience, consider adding simple morphology operations and connected clusters thresholding to segmentator command-line interface and update this page with those commands.
