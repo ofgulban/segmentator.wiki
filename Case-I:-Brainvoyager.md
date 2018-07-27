@@ -13,7 +13,7 @@ Siemens 7T scanner, MPRAGE T<sub>1</sub>-weighted and PD images, 0.7mm isotropic
 - [Automatic intensity inhomogeneity correction tool](http://brainvoyager.com/bv/doc/UsersGuide/Segmentation/IntensityInhomogeneityCorrection.html) is also used as an additional correction step.
 
 ### Problem:
-Following the [advanced segmentation pipeline in Brainvoyager](http://support.brainvoyager.com/volume-space/57-segmentation-advanced-tools/46-users-guide-advanced-segmentation-tools.html) after [intensity inhomogeneity correction](Intensity Inhomogeneity Correction), it can be seen that the GM labels are not correct in some areas.
+Following the [advanced segmentation pipeline in Brainvoyager](http://support.brainvoyager.com/volume-space/57-segmentation-advanced-tools/46-users-guide-advanced-segmentation-tools.html) after intensity inhomogeneity correction, it can be seen that the GM labels are not correct in some areas.
 
 <img src="pictures/howto_case1_fig1.png">
 
@@ -31,18 +31,22 @@ This work can also be done by using Segmentator, much less laboriously:
 3.  Position the red circular mask in the 2D Histogram (left panel) in a way to leave out the unwanted tissues (e.g vessels and pial surface) in the image browser (right panel). Like in the figure below.
 <img src="pictures/howto_case1_fig2.png">
 
-*TODO:* Make this figure animated by moving across slices for showing that the masking is done on the whole 3D data.
 4.  Save the mask (red voxels in the image browser) using *Export Nifti* button.
 5.  Mask the nifti file (*TODO: expand, can be done using fslmaths, nibabel + numpy or BV*).
 6.  Convert the nifti to VMR using the same plugin in Brainvoyager. Make sure that the file you want to convert back is in ```.nii``` format (unzipped), not ```.nii.gz```.
 
 After this operation -*tighter brain extraction* if you wish-, GM will not be overgrown in the advanced segmentation pipeline.
+
 <img src="pictures/howto_case1_anim01.gif">
 
 ---
 
 **Tip I:** Rather than doing the advanced segmentation again, the tight brain mask can also be used on the resulting segmentation (WM-GM).
+
 **Tip II:** Try using [erosion](https://en.wikipedia.org/wiki/Erosion_(morphology)) & [dilation](https://en.wikipedia.org/wiki/Dilation_(morphology)) operations on the mask exported from Segmentator to get rid of the wispy tendril structures. *TODO:* add a gist here for an example using scipy.ndimage.morphology and nibabel.
+
 **Tip III:** In step 2, gradient magnitude image can be computed using [[Deriche filter|Deriche-filter]] as an alternative.
+
 **Tip IV:** [V16 files can be converted to nifti](https://gist.github.com/ofgulban/42c38f6e6a05d65486ff1cbe5fd2a06d) to have higher precision than 8-bit unsigned integer precision of VMR files in Brainvoyager.
+
 **Tip V:** [FSL-FAST](https://fsl.fmrib.ox.ac.uk/fsl/fslwiki/FAST) by itself does a pretty good job on GM too for this data.
