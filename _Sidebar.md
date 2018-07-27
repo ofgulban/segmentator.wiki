@@ -14,6 +14,7 @@
 * [[Case III: Freesurfer]]
 * [[Case IV: Post-processing existing segmentations]]
 * [[Case V: Bottlenose dolphin brain]]
+* [[Case VI: Partial coverage]]
 
 **Utilities**
 * [[Connected clusters]]
