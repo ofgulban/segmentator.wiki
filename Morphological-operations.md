@@ -26,7 +26,7 @@ data = morphology.binary_dilation(data, iterations=1)
 out = Nifti1Image(data, header=nii.header, affine=nii.affine)
 save(out, basename + "_opening_closing.nii.gz")
 
-print 'Morphology operations are done.'
+print('Morphology operations are done.')
 ```
 
 For further information, see [scipy.ndimage.morphology](https://docs.scipy.org/doc/scipy-0.16.1/reference/ndimage.html#module-scipy.ndimage.morphology).
