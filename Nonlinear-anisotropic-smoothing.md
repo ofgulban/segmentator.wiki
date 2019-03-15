@@ -20,7 +20,7 @@ segmentator_filters /path/to/image.nii.gz --smoothing CURED --nr_iterations 30 -
 * **: This implementation has high RAM usage. For reference, an image with 384×384×256 voxels uses around 8 GB of memory. You can crop or mask your images for less memory consumption and faster processing.
 
 ### References
-* Weickert, J. (1998). Anisotropic diffusion in image processing. Image Rochester NY, 256(3), 170. <http://doi.org/10.1.1.11.751>
+* Weickert, J. (1998). Anisotropic diffusion in image processing. ECMI.
 
 * Mirebeau, J.-M., Fehrenbach, J., Risser, L., & Tobji, S. (2015). Anisotropic Diffusion in ITK, 1–9. <http://arxiv.org/abs/1503.00992>
 
