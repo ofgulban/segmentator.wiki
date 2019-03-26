@@ -89,5 +89,3 @@ Steps 6 to 12 does not cost any manual time. After having a decent WM-GM tissue 
 
 <img src="pictures/howto_case6_anim08.gif">
 
-___
-__TODO:__ For convenience, consider adding simple morphology operations and connected clusters thresholding to segmentator command-line interface and update this page with those commands.
