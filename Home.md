@@ -4,11 +4,7 @@ __[Segmentator](https://github.com/ofgulban/segmentator)__ is a free and open-so
 
 The goal is to provide a complementary tool to the already available brain tissue segmentation methods (to the best of our knowledge) in other software packages (FSL, Freesurfer, SPM, Brainvoyager, ITK-Snap, MIPAV).
 
-See the [installation instructions](https://github.com/ofgulban/segmentator/wiki/Installation).
-
 <img src="https://github.com/ofgulban/segmentator/blob/master/visuals/animation_01.gif" width=840 align="center" />
-
-This project is licensed under [GNU General Public License Version 3](http://www.gnu.org/licenses/gpl.html).
 
 **Before you start:** See the [[installation | Installation]], [[controls | Controls]] and [[general preprocessing | General Preprocessing]].
 ___
