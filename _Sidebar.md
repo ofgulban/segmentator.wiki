@@ -1,6 +1,5 @@
 **Intro**
 * [[Home]]
-* [[Featured]]
 
 **Getting started**
 * [[Installation]]
