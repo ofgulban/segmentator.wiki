@@ -12,4 +12,4 @@ TODO: Put this section under 'Getting started', when it is done.
 
 ### Reference
 
-- [Preprint](https://arxiv.org/abs/1705.03457) [submitted, under review]
+- Gulban, O. F. (2018). _The Relation between Color Spaces and Compositional Data Analysis Demonstrated with Magnetic Resonance Image Processing Applications._ Austrian Journal of Statistics, 47(5), 34–46. <http://doi.org/10.17713/ajs.v47i5.743>
