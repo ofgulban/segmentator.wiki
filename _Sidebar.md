@@ -5,7 +5,6 @@
 * [[Installation]]
 * [[Controls]]
 * [[General Preprocessing]]
-* [[Normalized graph cuts]]
 
 **How/When to use**
 * [[Case I: Brainvoyager]]
@@ -23,3 +22,6 @@
 
 **Experimental features**
 * [[Compositional 2D histograms]]
+
+**Deprecated**
+* [[Normalized graph cuts]]
