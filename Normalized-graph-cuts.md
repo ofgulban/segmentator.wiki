@@ -1,4 +1,4 @@
-> **Deprecation warning!** I cannot reliably make this work anymore. Mostly because of the changes in numpy and scikit-image. I might just redo this feature at some point in the future, scikit-image dependency is too cumbersome.
+> **Deprecation warning!** I cannot reliably make this work anymore (Segmentator >1.5.3). Mostly because of the changes in numpy and scikit-image. I might just redo this feature at some point in the future, scikit-image dependency is too cumbersome.
 
 ## Normalized graph cuts (N-cut) in Segmentator
 
