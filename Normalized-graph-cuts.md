@@ -1,6 +1,7 @@
-> **Deprecation warning!** I cannot reliably make this work anymore (Segmentator >1.5.3). Mostly because of the changes in numpy and scikit-image. I might just redo this feature at some point in the future, scikit-image dependency is too cumbersome.
+> **Deprecation warning!** I cannot reliably make this work anymore (Segmentator >1.5.3) in Python 3. Mostly because of the changes in numpy and scikit-image. I might just redo this feature at some point in the future, scikit-image dependency is too cumbersome.
 
 ## Normalized graph cuts (N-cut) in Segmentator
+0. Make sure to have Python 2.
 
 1. Make sure that you have [scikit-image](http://scikit-image.org/) built from __[this fork](https://github.com/ofgulban/scikit-image/tree/segmentator_dependency)__. _If you are worrying about messing up your current python modules we recommend using [miniconda](http://conda.pydata.org/miniconda.html) with [virtual python environments](http://conda.pydata.org/docs/using/envs.html)._
 
