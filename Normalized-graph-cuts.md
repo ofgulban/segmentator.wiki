@@ -1,4 +1,4 @@
-This is an __optional__ feature, you do not need to follow these steps if you are only interested in pre-defined widgets and free-hand lasso drawing.
+> **Deprecation warning!** I cannot reliably make this work anymore. Mostly because of the changes in numpy and scikit-image. I might just redo this feature at some point in the future, scikit-image dependency is too cumbersome.
 
 ## Normalized graph cuts (N-cut) in Segmentator
 
