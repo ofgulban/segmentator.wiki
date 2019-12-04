@@ -15,7 +15,7 @@ Segmentator can be used to remove most of the sulci from [bottlenose dolphin](ht
 <img src="pictures/howto_case5_fig01.png" width="300"/> <img src="pictures/howto_case5_fig02.png" width="300"/>
 
 ### Problem
-Slice-by-slice removal of the sulci included requires a lot of time considering the highly convoluted dolphin cortical structure.
+Slice-by-slice manual removal of the sulci requires a lot of time considering the highly convoluted dolphin cortical structure and the amount of slices.
 
 ### Solution
 A significant chunk of manual slice-by-slice work can be replaced by using Segmentator and a few morphological operations. Please note that this is not to say the proposed solution _completely_ replaces the slice-by-slice manual editing but gives a significant _boost_ by providing a better starting point.
