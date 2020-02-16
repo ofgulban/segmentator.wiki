@@ -26,13 +26,22 @@ Outer GM boundary should be fixed for the operations assuming correct GM segment
 This work can also be done by using Segmentator, much less laboriously:
 
 1.  Load the data to Segmentator:
-```segmentator /path/to/file.nii```
+```
+segmentator /path/to/file.nii
+```
+
 2.  Position the red circular mask in the 2D Histogram (left panel) in a way to leave out the unwanted tissues (e.g vessels and pial surface) in the image browser (right panel). Like in the figure below:
+
 <img src="pictures/howto_case2_fig2.png" width=600>
+
 4.  Save the mask (red voxels in the image browser) using *Export Nifti* button.
+
 5.  (optional) opening operation can improve the mask further (TODO: add gist).
+
 6.  Mask the nifti file:
-```fslmaths /path/to/file.nii.gz -mas /path/to/mask.nii.gz /path/to/file_masked.nii.gz```
+```
+fslmaths /path/to/file.nii.gz -mas /path/to/mask.nii.gz /path/to/file_masked.nii.gz
+```
 
 After this operation -*tighter brain extraction* if you wish-, outer GM regions looks more plausible.
 
