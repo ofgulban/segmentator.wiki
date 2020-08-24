@@ -15,13 +15,13 @@ segmentator_filters /path/to/image.nii.gz --smoothing CURED --nr_iterations 30 -
 ```
 <img src="pictures/nonlinear_anisotropic_filter_02.gif" width="300">
 
-### Alternative implementation
-
-- I have become aware that [AFNI](https://afni.nimh.nih.gov/) has a much older alternative implementation of this algorithm ([`3danisosmooth`](https://afni.nimh.nih.gov/pub/dist/doc/program_help/3danisosmooth.html)). Do consider using it as an alternative, as it has a few different knobs and dials to control it compared to my implementation here.
-
 ### Notes
 * *: Non-linear anisotopic diffusion based smoothing refers to the definition of Weickert (1998) here. This should not be confused with what Perona & Malik (1990) referred to as non-linear anisotropic smoothing. In Weickert's terminology, the method used by Perona & Malik is called non-linear _isotropic_ smoothing.
 * **: This implementation has high RAM usage. For reference, an image with 384×384×256 voxels uses around 8 GB of memory. You can crop or mask your images for less memory consumption and faster processing.
+
+### Alternative implementation
+
+- I have become aware that [AFNI](https://afni.nimh.nih.gov/) has a much older implementation of this algorithm ([`3danisosmooth`](https://afni.nimh.nih.gov/pub/dist/doc/program_help/3danisosmooth.html)). Do consider using it as an alternative, as it has a few different knobs and dials to control it compared to my implementation here.
 
 ### References
 * Weickert, J. (1998). Anisotropic diffusion in image processing. ECMI.
